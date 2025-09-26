@@ -1,0 +1,35 @@
+[2025-09-24T12:58:06-0500] kickoff daily run
+[2025-09-24T12:58:06-0500] docker compose up n8n/ollama
+/home/sai/n8n-local/dice-bot/scripts/daily-run.sh: line 29: docker: command not found
+[2025-09-24T12:58:07-05:00] scraping (parallel)
+[scrape] 2 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+[scrape] 3 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+[scrape] 1 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+[scrape] 4 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+2025-09-24T17:58:16.125Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+2025-09-24T17:58:16.089Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+2025-09-24T17:58:16.124Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+2025-09-24T17:58:16.129Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+2025-09-24T17:58:21.203Z page 1: no cards found → stopping.
+[scrape] 5 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+2025-09-24T17:58:21.442Z page 1: no cards found → stopping.
+2025-09-24T17:58:21.698Z page 1: no cards found → stopping.
+2025-09-24T17:58:21.724Z page 1: no cards found → stopping.
+[scrape] 6 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+[scrape] 7 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+[scrape] 8 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=(react+OR+%22react+developer%22+OR+%22full+stack%22+OR+%22spring+boot%22)+AND+(java+OR+javascript)
+2025-09-24T17:58:25.542Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+2025-09-24T17:58:26.424Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+2025-09-24T17:58:26.549Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=%28react+OR+%22react+developer%22+OR+%22full+stack%22+OR+%22spring+boot%22%29+AND+%28java+OR+javascript%29
+2025-09-24T17:58:26.564Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+2025-09-24T17:58:30.568Z page 1: no cards found → stopping.
+2025-09-24T17:58:31.929Z page 1: no cards found → stopping.
+2025-09-24T17:58:32.545Z page 1: no cards found → stopping.
+2025-09-24T17:58:33.263Z page 1: no cards found → stopping.
+[dedupe-jsonl] wrote outputs/jobs_latest.jsonl (0 unique)
+Wrote outputs/jobs_latest.xlsx and jobs_latest.csv
+[multiday] no rows in input; nothing to append.
+[scrape-many] done. rows = 0
+[2025-09-24T12:58:35-05:00] batch apply (SKIP_SUBMIT=0)
+[apply-from-excel-llm] total jobs found in excel: 0
+[2025-09-24T12:58:37-05:00] all done

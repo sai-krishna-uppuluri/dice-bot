@@ -1,0 +1,2045 @@
+[2025-09-23T10:53:39-0500] kickoff daily run
+[2025-09-23T10:53:39-0500] docker compose up n8n/ollama
+time="2025-09-23T10:53:40-05:00" level=warning msg="/home/sai/slack/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container ollama  Running
+ Container n8n  Running
+[2025-09-23T10:53:41-05:00] scraping (parallel)
+[scrape] 1 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+[scrape] 2 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+[scrape] 3 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+[scrape] 4 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+[scrape] 5 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+[scrape] 6 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+[scrape] 7 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+[scrape] 8 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=(react+OR+"react+developer"+OR+"full+stack"+OR+"spring+boot")+AND+(java+OR+javascript)
+2025-09-23T15:53:45.081Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+2025-09-23T15:53:45.103Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+2025-09-23T15:53:45.111Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+2025-09-23T15:53:45.116Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+2025-09-23T15:53:45.120Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+2025-09-23T15:53:45.122Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+2025-09-23T15:53:45.129Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+2025-09-23T15:53:45.162Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=(react+OR+"react+developer"+OR+"full+stack"+OR+"spring+boot")+AND+(java+OR+javascript)
+2025-09-23T15:53:52.485Z page 1: saved 12 so far
+2025-09-23T15:53:53.471Z page 1: saved 8 so far
+2025-09-23T15:53:53.820Z page 1: saved 20 so far
+2025-09-23T15:53:53.847Z page 1: saved 20 so far
+2025-09-23T15:53:54.253Z page 1: saved 18 so far
+2025-09-23T15:53:54.379Z page 1: saved 20 so far
+2025-09-23T15:53:54.878Z page 1: saved 20 so far
+2025-09-23T15:53:55.134Z page 1: saved 20 so far
+2025-09-23T15:53:57.283Z page 2: saved 12 so far
+2025-09-23T15:53:57.284Z page 2: no cards found → stopping.
+2025-09-23T15:53:58.325Z page 2: saved 8 so far
+2025-09-23T15:53:58.325Z page 2: no cards found → stopping.
+2025-09-23T15:53:58.533Z page 2: saved 22 so far
+2025-09-23T15:53:58.717Z page 2: saved 40 so far
+2025-09-23T15:53:58.967Z page 2: saved 18 so far
+2025-09-23T15:53:58.968Z page 2: no cards found → stopping.
+2025-09-23T15:53:59.716Z page 2: saved 40 so far
+2025-09-23T15:53:59.810Z page 2: saved 27 so far
+2025-09-23T15:53:59.984Z page 2: saved 40 so far
+2025-09-23T15:54:03.170Z page 3: saved 22 so far
+2025-09-23T15:54:03.170Z page 3: no cards found → stopping.
+2025-09-23T15:54:03.371Z page 3: saved 60 so far
+2025-09-23T15:54:04.423Z page 3: saved 27 so far
+2025-09-23T15:54:04.423Z page 3: no cards found → stopping.
+2025-09-23T15:54:04.582Z page 3: saved 60 so far
+2025-09-23T15:54:04.776Z page 3: saved 60 so far
+2025-09-23T15:54:07.926Z page 4: saved 80 so far
+2025-09-23T15:54:09.449Z page 4: saved 62 so far
+2025-09-23T15:54:09.704Z page 4: saved 80 so far
+2025-09-23T15:54:12.620Z page 5: saved 100 so far
+2025-09-23T15:54:13.969Z page 5: saved 62 so far
+2025-09-23T15:54:13.970Z page 5: no cards found → stopping.
+2025-09-23T15:54:14.356Z page 5: saved 100 so far
+2025-09-23T15:54:17.072Z page 6: saved 101 so far
+2025-09-23T15:54:19.160Z page 6: saved 120 so far
+2025-09-23T15:54:21.495Z page 7: saved 101 so far
+2025-09-23T15:54:21.495Z page 7: no cards found → stopping.
+2025-09-23T15:54:24.046Z page 7: saved 140 so far
+2025-09-23T15:54:28.810Z page 8: saved 146 so far
+2025-09-23T15:54:33.546Z page 9: saved 146 so far
+2025-09-23T15:54:33.547Z page 9: no cards found → stopping.
+[dedupe-jsonl] wrote outputs/jobs_20250923_deduped.jsonl (192 unique)
+Wrote outputs/jobs_latest.xlsx and jobs_latest.csv
+[multiday] appended 192 rows for 20250923 into outputs/jobs_master.xlsx
+[scrape-many] done. rows = 192
+[2025-09-23T10:54:34-05:00] batch apply (SKIP_SUBMIT=0)
+[apply-from-excel-llm] total jobs found in excel: 192
+[apply-from-excel-llm] using resume → /home/sai/n8n-local/dice-bot/resumes/Sai_Krishna_Uppuluri_Resume_Java.pdf
+[1/192] Opening: https://www.dice.com/job-detail/1e707d98-5dd9-40a8-8740-09db60079f52
+2025-09-23T15:54:39.117Z [1] goto → https://www.dice.com/job-detail/1e707d98-5dd9-40a8-8740-09db60079f52
+2025-09-23T15:54:42.726Z [1] loaded job in 0ms
+2025-09-23T15:54:42.726Z [1] loaded job in 1ms
+2025-09-23T15:54:45.149Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T15:55:05.450Z [1] apply page ready in 19116ms URL=https://www.dice.com/job-detail/1e707d98-5dd9-40a8-8740-09db60079f52
+2025-09-23T15:55:05.451Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T15:55:09.133Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T15:55:09.134Z [1] uploadResumeIfNeeded → 3683ms
+2025-09-23T15:55:09.187Z [1] fillBasics → done
+2025-09-23T15:55:09.187Z [1] fillBasics → 53ms
+2025-09-23T15:55:12.021Z [1] clickNextSteps → advanced 2834ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/1e707d98-5dd9-40a8-8740-09db60079f52","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/1e707d98-5dd9-40a8-8740-09db60079f52"}
+[2/192] Opening: https://www.dice.com/job-detail/bc111914-bff5-473f-ad0b-c8304b606ce9
+2025-09-23T15:55:19.874Z [1] goto → https://www.dice.com/job-detail/bc111914-bff5-473f-ad0b-c8304b606ce9
+2025-09-23T15:55:23.447Z [1] loaded job in 0ms
+2025-09-23T15:55:23.447Z [1] loaded job in 1ms
+2025-09-23T15:55:25.875Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T15:55:46.451Z [1] apply page ready in 19299ms URL=https://www.dice.com/job-detail/bc111914-bff5-473f-ad0b-c8304b606ce9
+2025-09-23T15:55:46.451Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T15:55:50.087Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T15:55:50.088Z [1] uploadResumeIfNeeded → 3636ms
+2025-09-23T15:55:50.108Z [1] fillBasics → done
+2025-09-23T15:55:50.108Z [1] fillBasics → 20ms
+2025-09-23T15:55:52.962Z [1] clickNextSteps → advanced 2853ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/bc111914-bff5-473f-ad0b-c8304b606ce9","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/bc111914-bff5-473f-ad0b-c8304b606ce9"}
+[3/192] Opening: https://www.dice.com/job-detail/c730ab08-a2c8-4ab8-8783-203c7b52497e
+2025-09-23T15:56:11.567Z [1] goto → https://www.dice.com/job-detail/c730ab08-a2c8-4ab8-8783-203c7b52497e
+2025-09-23T15:56:15.018Z [1] loaded job in 0ms
+2025-09-23T15:56:15.019Z [1] loaded job in 1ms
+2025-09-23T15:56:17.437Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T15:56:37.695Z [1] apply page ready in 19253ms URL=https://www.dice.com/job-detail/c730ab08-a2c8-4ab8-8783-203c7b52497e
+2025-09-23T15:56:37.695Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T15:56:41.337Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T15:56:41.337Z [1] uploadResumeIfNeeded → 3641ms
+2025-09-23T15:56:41.364Z [1] fillBasics → done
+2025-09-23T15:56:41.364Z [1] fillBasics → 26ms
+2025-09-23T15:56:44.243Z [1] clickNextSteps → advanced 2879ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/c730ab08-a2c8-4ab8-8783-203c7b52497e","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/c730ab08-a2c8-4ab8-8783-203c7b52497e"}
+[4/192] Opening: https://www.dice.com/job-detail/e3e39431-e18e-4f35-aad4-11c895aa3d1a
+2025-09-23T15:56:51.926Z [1] goto → https://www.dice.com/job-detail/e3e39431-e18e-4f35-aad4-11c895aa3d1a
+2025-09-23T15:56:55.561Z [1] loaded job in 0ms
+2025-09-23T15:56:55.561Z [1] loaded job in 1ms
+2025-09-23T15:56:58.011Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T15:57:18.340Z [1] apply page ready in 19265ms URL=https://www.dice.com/job-detail/e3e39431-e18e-4f35-aad4-11c895aa3d1a
+2025-09-23T15:57:18.341Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T15:57:21.990Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T15:57:21.990Z [1] uploadResumeIfNeeded → 3649ms
+2025-09-23T15:57:22.013Z [1] fillBasics → done
+2025-09-23T15:57:22.014Z [1] fillBasics → 24ms
+2025-09-23T15:57:24.966Z [1] clickNextSteps → advanced 2952ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/e3e39431-e18e-4f35-aad4-11c895aa3d1a","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/e3e39431-e18e-4f35-aad4-11c895aa3d1a"}
+[5/192] Opening: https://www.dice.com/job-detail/e8655881-51db-466b-87f6-492fbeaf2d9b
+2025-09-23T15:57:32.764Z [1] goto → https://www.dice.com/job-detail/e8655881-51db-466b-87f6-492fbeaf2d9b
+2025-09-23T15:57:36.384Z [1] loaded job in 0ms
+2025-09-23T15:57:36.384Z [1] loaded job in 1ms
+2025-09-23T15:57:38.800Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T15:57:59.096Z [1] apply page ready in 19255ms URL=https://www.dice.com/job-detail/e8655881-51db-466b-87f6-492fbeaf2d9b
+2025-09-23T15:57:59.097Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T15:58:02.726Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T15:58:02.726Z [1] uploadResumeIfNeeded → 3629ms
+2025-09-23T15:58:02.755Z [1] fillBasics → done
+2025-09-23T15:58:02.755Z [1] fillBasics → 29ms
+2025-09-23T15:58:05.850Z [1] clickNextSteps → advanced 3094ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/e8655881-51db-466b-87f6-492fbeaf2d9b","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/e8655881-51db-466b-87f6-492fbeaf2d9b"}
+[6/192] Opening: https://www.dice.com/job-detail/9b33b1a2-556e-4733-8f2f-9535f7983df2
+2025-09-23T15:58:13.424Z [1] goto → https://www.dice.com/job-detail/9b33b1a2-556e-4733-8f2f-9535f7983df2
+2025-09-23T15:58:16.961Z [1] loaded job in 0ms
+2025-09-23T15:58:16.961Z [1] loaded job in 1ms
+2025-09-23T15:58:19.376Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T15:58:39.708Z [1] apply page ready in 19313ms URL=https://www.dice.com/job-detail/9b33b1a2-556e-4733-8f2f-9535f7983df2
+2025-09-23T15:58:39.708Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T15:58:43.349Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T15:58:43.350Z [1] uploadResumeIfNeeded → 3641ms
+2025-09-23T15:58:43.383Z [1] fillBasics → done
+2025-09-23T15:58:43.383Z [1] fillBasics → 33ms
+2025-09-23T15:58:46.191Z [1] clickNextSteps → advanced 2807ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/9b33b1a2-556e-4733-8f2f-9535f7983df2","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/9b33b1a2-556e-4733-8f2f-9535f7983df2"}
+[7/192] Opening: https://www.dice.com/job-detail/07b211e5-741d-4a29-a7bf-24880bfc88da
+2025-09-23T15:59:03.958Z [1] goto → https://www.dice.com/job-detail/07b211e5-741d-4a29-a7bf-24880bfc88da
+2025-09-23T15:59:07.456Z [1] loaded job in 0ms
+2025-09-23T15:59:07.456Z [1] loaded job in 1ms
+2025-09-23T15:59:09.872Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T15:59:30.144Z [1] apply page ready in 19267ms URL=https://www.dice.com/job-detail/07b211e5-741d-4a29-a7bf-24880bfc88da
+2025-09-23T15:59:30.144Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T15:59:33.790Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T15:59:33.790Z [1] uploadResumeIfNeeded → 3645ms
+2025-09-23T15:59:33.820Z [1] fillBasics → done
+2025-09-23T15:59:33.821Z [1] fillBasics → 31ms
+2025-09-23T15:59:36.687Z [1] clickNextSteps → advanced 2866ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/07b211e5-741d-4a29-a7bf-24880bfc88da","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/07b211e5-741d-4a29-a7bf-24880bfc88da"}
+[8/192] Opening: https://www.dice.com/job-detail/9c18119f-863c-4606-9122-07cac8c59a2b
+2025-09-23T15:59:44.665Z [1] goto → https://www.dice.com/job-detail/9c18119f-863c-4606-9122-07cac8c59a2b
+2025-09-23T15:59:48.160Z [1] loaded job in 0ms
+2025-09-23T15:59:48.160Z [1] loaded job in 1ms
+2025-09-23T15:59:50.580Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:00:10.844Z [1] apply page ready in 19245ms URL=https://www.dice.com/job-detail/9c18119f-863c-4606-9122-07cac8c59a2b
+2025-09-23T16:00:10.845Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:00:14.473Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:00:14.473Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:00:14.491Z [1] fillBasics → done
+2025-09-23T16:00:14.491Z [1] fillBasics → 18ms
+2025-09-23T16:00:17.324Z [1] clickNextSteps → advanced 2833ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/9c18119f-863c-4606-9122-07cac8c59a2b","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/9c18119f-863c-4606-9122-07cac8c59a2b"}
+[9/192] Opening: https://www.dice.com/job-detail/3a99864e-5a86-446c-bc84-735fe584efd3
+2025-09-23T16:00:25.226Z [1] goto → https://www.dice.com/job-detail/3a99864e-5a86-446c-bc84-735fe584efd3
+2025-09-23T16:00:28.567Z [1] loaded job in 0ms
+2025-09-23T16:00:28.568Z [1] loaded job in 1ms
+2025-09-23T16:00:30.982Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:00:51.234Z [1] apply page ready in 19255ms URL=https://www.dice.com/job-detail/3a99864e-5a86-446c-bc84-735fe584efd3
+2025-09-23T16:00:51.234Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:00:54.863Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:00:54.863Z [1] uploadResumeIfNeeded → 3629ms
+2025-09-23T16:00:54.886Z [1] fillBasics → done
+2025-09-23T16:00:54.887Z [1] fillBasics → 24ms
+2025-09-23T16:00:57.682Z [1] clickNextSteps → advanced 2795ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/3a99864e-5a86-446c-bc84-735fe584efd3","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/3a99864e-5a86-446c-bc84-735fe584efd3"}
+[10/192] Opening: https://www.dice.com/job-detail/e7c0948d-ba18-4f7a-8e5f-9cdeb8d23cb9
+2025-09-23T16:01:05.355Z [1] goto → https://www.dice.com/job-detail/e7c0948d-ba18-4f7a-8e5f-9cdeb8d23cb9
+2025-09-23T16:01:08.966Z [1] loaded job in 0ms
+2025-09-23T16:01:08.966Z [1] loaded job in 1ms
+2025-09-23T16:01:11.380Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:01:31.559Z [1] apply page ready in 19223ms URL=https://www.dice.com/job-detail/e7c0948d-ba18-4f7a-8e5f-9cdeb8d23cb9
+2025-09-23T16:01:31.559Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:01:35.188Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:01:35.188Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:01:35.205Z [1] fillBasics → done
+2025-09-23T16:01:35.206Z [1] fillBasics → 18ms
+2025-09-23T16:01:38.138Z [1] clickNextSteps → advanced 2932ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/e7c0948d-ba18-4f7a-8e5f-9cdeb8d23cb9","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/e7c0948d-ba18-4f7a-8e5f-9cdeb8d23cb9"}
+[11/192] Opening: https://www.dice.com/job-detail/62a4c7ab-f163-4ceb-b048-0dfc8ce2a2c7
+2025-09-23T16:01:45.833Z [1] goto → https://www.dice.com/job-detail/62a4c7ab-f163-4ceb-b048-0dfc8ce2a2c7
+2025-09-23T16:01:49.341Z [1] loaded job in 0ms
+2025-09-23T16:01:49.341Z [1] loaded job in 1ms
+2025-09-23T16:01:55.312Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:02:15.661Z [1] apply page ready in 19239ms URL=https://www.dice.com/job-detail/62a4c7ab-f163-4ceb-b048-0dfc8ce2a2c7
+2025-09-23T16:02:15.661Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:02:19.301Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:02:19.301Z [1] uploadResumeIfNeeded → 3640ms
+2025-09-23T16:02:19.332Z [1] fillBasics → done
+2025-09-23T16:02:19.333Z [1] fillBasics → 32ms
+2025-09-23T16:02:22.103Z [1] clickNextSteps → advanced 2770ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/62a4c7ab-f163-4ceb-b048-0dfc8ce2a2c7","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/62a4c7ab-f163-4ceb-b048-0dfc8ce2a2c7"}
+[12/192] Opening: https://www.dice.com/job-detail/d23fd03a-b7eb-49b7-a915-0975cabe0d60
+2025-09-23T16:02:39.696Z [1] goto → https://www.dice.com/job-detail/d23fd03a-b7eb-49b7-a915-0975cabe0d60
+2025-09-23T16:02:43.052Z [1] loaded job in 0ms
+2025-09-23T16:02:43.052Z [1] loaded job in 1ms
+2025-09-23T16:02:45.466Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:03:05.773Z [1] apply page ready in 19296ms URL=https://www.dice.com/job-detail/d23fd03a-b7eb-49b7-a915-0975cabe0d60
+2025-09-23T16:03:05.773Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:03:09.404Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:03:09.404Z [1] uploadResumeIfNeeded → 3630ms
+2025-09-23T16:03:09.416Z [1] fillBasics → done
+2025-09-23T16:03:09.417Z [1] fillBasics → 13ms
+2025-09-23T16:03:12.428Z [1] clickNextSteps → advanced 3011ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/d23fd03a-b7eb-49b7-a915-0975cabe0d60","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/d23fd03a-b7eb-49b7-a915-0975cabe0d60"}
+[13/192] Opening: https://www.dice.com/job-detail/10abaec6-ecd5-4ac7-8d75-57f847a26062
+2025-09-23T16:03:20.171Z [1] goto → https://www.dice.com/job-detail/10abaec6-ecd5-4ac7-8d75-57f847a26062
+2025-09-23T16:03:23.665Z [1] loaded job in 0ms
+2025-09-23T16:03:23.666Z [1] loaded job in 1ms
+2025-09-23T16:03:26.081Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:03:46.230Z [1] apply page ready in 19185ms URL=https://www.dice.com/job-detail/10abaec6-ecd5-4ac7-8d75-57f847a26062
+2025-09-23T16:03:46.230Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:03:49.857Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:03:49.857Z [1] uploadResumeIfNeeded → 3627ms
+2025-09-23T16:03:49.875Z [1] fillBasics → done
+2025-09-23T16:03:49.876Z [1] fillBasics → 18ms
+2025-09-23T16:03:52.729Z [1] clickNextSteps → advanced 2853ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/10abaec6-ecd5-4ac7-8d75-57f847a26062","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/10abaec6-ecd5-4ac7-8d75-57f847a26062"}
+[14/192] Opening: https://www.dice.com/job-detail/77972bf4-bed6-4adf-97be-6152f80e5704
+2025-09-23T16:04:01.638Z [1] goto → https://www.dice.com/job-detail/77972bf4-bed6-4adf-97be-6152f80e5704
+2025-09-23T16:04:05.211Z [1] loaded job in 0ms
+2025-09-23T16:04:05.212Z [1] loaded job in 1ms
+2025-09-23T16:04:07.630Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:04:28.022Z [1] apply page ready in 19292ms URL=https://www.dice.com/job-detail/77972bf4-bed6-4adf-97be-6152f80e5704
+2025-09-23T16:04:28.023Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:04:31.663Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:04:31.663Z [1] uploadResumeIfNeeded → 3640ms
+2025-09-23T16:04:31.696Z [1] fillBasics → done
+2025-09-23T16:04:31.696Z [1] fillBasics → 33ms
+2025-09-23T16:04:34.558Z [1] clickNextSteps → advanced 2861ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/77972bf4-bed6-4adf-97be-6152f80e5704","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/77972bf4-bed6-4adf-97be-6152f80e5704"}
+[15/192] Opening: https://www.dice.com/job-detail/b65f0cbd-fb45-4030-b1bf-1e76c27e1ec8
+2025-09-23T16:04:42.414Z [1] goto → https://www.dice.com/job-detail/b65f0cbd-fb45-4030-b1bf-1e76c27e1ec8
+2025-09-23T16:04:45.884Z [1] loaded job in 0ms
+2025-09-23T16:04:45.884Z [1] loaded job in 1ms
+2025-09-23T16:04:48.307Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:05:08.612Z [1] apply page ready in 19213ms URL=https://www.dice.com/job-detail/b65f0cbd-fb45-4030-b1bf-1e76c27e1ec8
+2025-09-23T16:05:08.613Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:05:12.241Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:05:12.241Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:05:12.261Z [1] fillBasics → done
+2025-09-23T16:05:12.261Z [1] fillBasics → 20ms
+2025-09-23T16:05:15.123Z [1] clickNextSteps → advanced 2861ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/b65f0cbd-fb45-4030-b1bf-1e76c27e1ec8","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/b65f0cbd-fb45-4030-b1bf-1e76c27e1ec8"}
+[16/192] Opening: https://www.dice.com/job-detail/536ad087-be69-4782-95ee-b3cc0f095a65
+2025-09-23T16:05:22.380Z [1] goto → https://www.dice.com/job-detail/536ad087-be69-4782-95ee-b3cc0f095a65
+2025-09-23T16:05:26.258Z [1] loaded job in 0ms
+2025-09-23T16:05:26.258Z [1] loaded job in 1ms
+2025-09-23T16:05:28.682Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:05:48.849Z [1] apply page ready in 19153ms URL=https://www.dice.com/job-detail/536ad087-be69-4782-95ee-b3cc0f095a65
+2025-09-23T16:05:48.849Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:05:52.475Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:05:52.475Z [1] uploadResumeIfNeeded → 3626ms
+2025-09-23T16:05:52.489Z [1] fillBasics → done
+2025-09-23T16:05:52.490Z [1] fillBasics → 15ms
+2025-09-23T16:05:55.370Z [1] clickNextSteps → advanced 2880ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/536ad087-be69-4782-95ee-b3cc0f095a65","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/536ad087-be69-4782-95ee-b3cc0f095a65"}
+[17/192] Opening: https://www.dice.com/job-detail/35270932-3b32-41b9-8936-1e36da940202
+2025-09-23T16:06:02.787Z [1] goto → https://www.dice.com/job-detail/35270932-3b32-41b9-8936-1e36da940202
+2025-09-23T16:06:06.460Z [1] loaded job in 0ms
+2025-09-23T16:06:06.460Z [1] loaded job in 1ms
+2025-09-23T16:06:08.877Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:06:29.139Z [1] apply page ready in 19238ms URL=https://www.dice.com/job-detail/35270932-3b32-41b9-8936-1e36da940202
+2025-09-23T16:06:29.140Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:06:32.770Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:06:32.770Z [1] uploadResumeIfNeeded → 3630ms
+2025-09-23T16:06:32.793Z [1] fillBasics → done
+2025-09-23T16:06:32.793Z [1] fillBasics → 23ms
+2025-09-23T16:06:35.797Z [1] clickNextSteps → advanced 3004ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/35270932-3b32-41b9-8936-1e36da940202","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/35270932-3b32-41b9-8936-1e36da940202"}
+[18/192] Opening: https://www.dice.com/job-detail/36e84763-4412-4d79-8153-de0f63a70570
+2025-09-23T16:06:43.407Z [1] goto → https://www.dice.com/job-detail/36e84763-4412-4d79-8153-de0f63a70570
+2025-09-23T16:06:46.844Z [1] loaded job in 0ms
+2025-09-23T16:06:46.844Z [1] loaded job in 1ms
+2025-09-23T16:06:49.268Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:07:09.437Z [1] apply page ready in 19139ms URL=https://www.dice.com/job-detail/36e84763-4412-4d79-8153-de0f63a70570
+2025-09-23T16:07:09.438Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:07:13.078Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:07:13.078Z [1] uploadResumeIfNeeded → 3640ms
+2025-09-23T16:07:13.104Z [1] fillBasics → done
+2025-09-23T16:07:13.104Z [1] fillBasics → 26ms
+2025-09-23T16:07:15.937Z [1] clickNextSteps → advanced 2833ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/36e84763-4412-4d79-8153-de0f63a70570","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/36e84763-4412-4d79-8153-de0f63a70570"}
+[19/192] Opening: https://www.dice.com/job-detail/1205a6cd-58e3-455d-a4af-c342b9d27334
+2025-09-23T16:07:23.588Z [1] goto → https://www.dice.com/job-detail/1205a6cd-58e3-455d-a4af-c342b9d27334
+2025-09-23T16:07:27.097Z [1] loaded job in 0ms
+2025-09-23T16:07:27.097Z [1] loaded job in 1ms
+2025-09-23T16:07:29.525Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:07:49.656Z [1] apply page ready in 19120ms URL=https://www.dice.com/job-detail/1205a6cd-58e3-455d-a4af-c342b9d27334
+2025-09-23T16:07:49.656Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:07:53.280Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:07:53.281Z [1] uploadResumeIfNeeded → 3625ms
+2025-09-23T16:07:53.296Z [1] fillBasics → done
+2025-09-23T16:07:53.296Z [1] fillBasics → 15ms
+2025-09-23T16:07:56.169Z [1] clickNextSteps → advanced 2873ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/1205a6cd-58e3-455d-a4af-c342b9d27334","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/1205a6cd-58e3-455d-a4af-c342b9d27334"}
+[20/192] Opening: https://www.dice.com/job-detail/09a318c9-e786-4fa9-b0cc-c4d1bc65c835
+2025-09-23T16:08:03.478Z [1] goto → https://www.dice.com/job-detail/09a318c9-e786-4fa9-b0cc-c4d1bc65c835
+2025-09-23T16:08:07.068Z [1] loaded job in 0ms
+2025-09-23T16:08:07.069Z [1] loaded job in 1ms
+2025-09-23T16:08:09.482Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:08:29.516Z [1] apply page ready in 19070ms URL=https://www.dice.com/job-detail/09a318c9-e786-4fa9-b0cc-c4d1bc65c835
+2025-09-23T16:08:29.516Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:08:33.148Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:08:33.148Z [1] uploadResumeIfNeeded → 3632ms
+2025-09-23T16:08:33.176Z [1] fillBasics → done
+2025-09-23T16:08:33.177Z [1] fillBasics → 29ms
+2025-09-23T16:08:36.048Z [1] clickNextSteps → advanced 2871ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/09a318c9-e786-4fa9-b0cc-c4d1bc65c835","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/09a318c9-e786-4fa9-b0cc-c4d1bc65c835"}
+[21/192] Opening: https://www.dice.com/job-detail/6240fb0c-308a-415a-84bc-9b303bea3de2
+2025-09-23T16:08:43.547Z [1] goto → https://www.dice.com/job-detail/6240fb0c-308a-415a-84bc-9b303bea3de2
+2025-09-23T16:08:47.108Z [1] loaded job in 0ms
+2025-09-23T16:08:47.108Z [1] loaded job in 1ms
+2025-09-23T16:08:49.520Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:09:09.564Z [1] apply page ready in 19077ms URL=https://www.dice.com/job-detail/6240fb0c-308a-415a-84bc-9b303bea3de2
+2025-09-23T16:09:09.564Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:09:13.181Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:09:13.181Z [1] uploadResumeIfNeeded → 3617ms
+2025-09-23T16:09:13.196Z [1] fillBasics → done
+2025-09-23T16:09:13.196Z [1] fillBasics → 15ms
+2025-09-23T16:09:16.270Z [1] clickNextSteps → advanced 3074ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/6240fb0c-308a-415a-84bc-9b303bea3de2","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/6240fb0c-308a-415a-84bc-9b303bea3de2"}
+[22/192] Opening: https://www.dice.com/job-detail/74a3785f-1c68-4898-8899-34641260577f
+2025-09-23T16:09:23.600Z [1] goto → https://www.dice.com/job-detail/74a3785f-1c68-4898-8899-34641260577f
+2025-09-23T16:09:27.127Z [1] loaded job in 0ms
+2025-09-23T16:09:27.127Z [1] loaded job in 1ms
+2025-09-23T16:09:29.550Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:09:49.805Z [1] apply page ready in 19314ms URL=https://www.dice.com/job-detail/74a3785f-1c68-4898-8899-34641260577f
+2025-09-23T16:09:49.806Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:09:53.427Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:09:53.427Z [1] uploadResumeIfNeeded → 3621ms
+2025-09-23T16:09:53.442Z [1] fillBasics → done
+2025-09-23T16:09:53.442Z [1] fillBasics → 15ms
+2025-09-23T16:09:56.346Z [1] clickNextSteps → advanced 2904ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/74a3785f-1c68-4898-8899-34641260577f","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/74a3785f-1c68-4898-8899-34641260577f"}
+[23/192] Opening: https://www.dice.com/job-detail/c42e5a4e-9728-43c8-b6d7-3f7aab6a5a7a
+2025-09-23T16:10:04.326Z [1] goto → https://www.dice.com/job-detail/c42e5a4e-9728-43c8-b6d7-3f7aab6a5a7a
+2025-09-23T16:10:07.718Z [1] loaded job in 0ms
+2025-09-23T16:10:07.718Z [1] loaded job in 1ms
+2025-09-23T16:10:10.129Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:10:30.199Z [1] apply page ready in 19119ms URL=https://www.dice.com/job-detail/c42e5a4e-9728-43c8-b6d7-3f7aab6a5a7a
+2025-09-23T16:10:30.200Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:10:33.820Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:10:33.820Z [1] uploadResumeIfNeeded → 3620ms
+2025-09-23T16:10:33.832Z [1] fillBasics → done
+2025-09-23T16:10:33.832Z [1] fillBasics → 12ms
+2025-09-23T16:10:36.847Z [1] clickNextSteps → advanced 3014ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/c42e5a4e-9728-43c8-b6d7-3f7aab6a5a7a","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/c42e5a4e-9728-43c8-b6d7-3f7aab6a5a7a"}
+[24/192] Opening: https://www.dice.com/job-detail/72c23f3d-85d9-4195-a9c4-4b023a1175a3
+2025-09-23T16:10:44.155Z [1] goto → https://www.dice.com/job-detail/72c23f3d-85d9-4195-a9c4-4b023a1175a3
+2025-09-23T16:10:47.895Z [1] loaded job in 0ms
+2025-09-23T16:10:47.895Z [1] loaded job in 1ms
+2025-09-23T16:10:50.310Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:11:10.463Z [1] apply page ready in 19130ms URL=https://www.dice.com/job-detail/72c23f3d-85d9-4195-a9c4-4b023a1175a3
+2025-09-23T16:11:10.463Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:11:14.083Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:11:14.084Z [1] uploadResumeIfNeeded → 3621ms
+2025-09-23T16:11:14.102Z [1] fillBasics → done
+2025-09-23T16:11:14.102Z [1] fillBasics → 18ms
+2025-09-23T16:11:16.958Z [1] clickNextSteps → advanced 2856ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/72c23f3d-85d9-4195-a9c4-4b023a1175a3","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/72c23f3d-85d9-4195-a9c4-4b023a1175a3"}
+[25/192] Opening: https://www.dice.com/job-detail/32f60e20-5751-4a35-bbed-31a6cea9560e
+2025-09-23T16:11:24.588Z [1] goto → https://www.dice.com/job-detail/32f60e20-5751-4a35-bbed-31a6cea9560e
+2025-09-23T16:11:28.309Z [1] loaded job in 0ms
+2025-09-23T16:11:28.310Z [1] loaded job in 1ms
+2025-09-23T16:11:30.723Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:11:50.776Z [1] apply page ready in 19076ms URL=https://www.dice.com/job-detail/32f60e20-5751-4a35-bbed-31a6cea9560e
+2025-09-23T16:11:50.776Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:11:54.396Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:11:54.396Z [1] uploadResumeIfNeeded → 3620ms
+2025-09-23T16:11:54.408Z [1] fillBasics → done
+2025-09-23T16:11:54.408Z [1] fillBasics → 12ms
+2025-09-23T16:11:57.324Z [1] clickNextSteps → advanced 2916ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/32f60e20-5751-4a35-bbed-31a6cea9560e","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/32f60e20-5751-4a35-bbed-31a6cea9560e"}
+[26/192] Opening: https://www.dice.com/job-detail/1013b8ef-59f9-48d4-87a9-f72727d7ac22
+2025-09-23T16:12:04.955Z [1] goto → https://www.dice.com/job-detail/1013b8ef-59f9-48d4-87a9-f72727d7ac22
+2025-09-23T16:12:08.481Z [1] loaded job in 0ms
+2025-09-23T16:12:08.481Z [1] loaded job in 1ms
+2025-09-23T16:12:10.897Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:12:31.056Z [1] apply page ready in 19151ms URL=https://www.dice.com/job-detail/1013b8ef-59f9-48d4-87a9-f72727d7ac22
+2025-09-23T16:12:31.056Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:12:34.676Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:12:34.676Z [1] uploadResumeIfNeeded → 3619ms
+2025-09-23T16:12:34.691Z [1] fillBasics → done
+2025-09-23T16:12:34.691Z [1] fillBasics → 15ms
+2025-09-23T16:12:37.541Z [1] clickNextSteps → advanced 2850ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/1013b8ef-59f9-48d4-87a9-f72727d7ac22","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/1013b8ef-59f9-48d4-87a9-f72727d7ac22"}
+[27/192] Opening: https://www.dice.com/job-detail/bf893761-63b5-45e2-8cbf-1714e44ca170
+2025-09-23T16:12:45.140Z [1] goto → https://www.dice.com/job-detail/bf893761-63b5-45e2-8cbf-1714e44ca170
+2025-09-23T16:12:48.387Z [1] loaded job in 0ms
+2025-09-23T16:12:48.387Z [1] loaded job in 1ms
+2025-09-23T16:12:50.805Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:13:10.969Z [1] apply page ready in 19168ms URL=https://www.dice.com/job-detail/bf893761-63b5-45e2-8cbf-1714e44ca170
+2025-09-23T16:13:10.969Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:13:14.589Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:13:14.589Z [1] uploadResumeIfNeeded → 3619ms
+2025-09-23T16:13:14.601Z [1] fillBasics → done
+2025-09-23T16:13:14.601Z [1] fillBasics → 12ms
+2025-09-23T16:13:17.482Z [1] clickNextSteps → advanced 2880ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/bf893761-63b5-45e2-8cbf-1714e44ca170","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/bf893761-63b5-45e2-8cbf-1714e44ca170"}
+[28/192] Opening: https://www.dice.com/job-detail/6bf05abc-7625-4fc9-acea-aebe8dda2fb6
+2025-09-23T16:13:24.829Z [1] goto → https://www.dice.com/job-detail/6bf05abc-7625-4fc9-acea-aebe8dda2fb6
+2025-09-23T16:13:28.568Z [1] loaded job in 0ms
+2025-09-23T16:13:28.568Z [1] loaded job in 1ms
+2025-09-23T16:13:30.991Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:13:51.053Z [1] apply page ready in 19071ms URL=https://www.dice.com/job-detail/6bf05abc-7625-4fc9-acea-aebe8dda2fb6
+2025-09-23T16:13:51.053Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:13:54.673Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:13:54.673Z [1] uploadResumeIfNeeded → 3620ms
+2025-09-23T16:13:54.693Z [1] fillBasics → done
+2025-09-23T16:13:54.694Z [1] fillBasics → 21ms
+2025-09-23T16:13:57.795Z [1] clickNextSteps → advanced 3101ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/6bf05abc-7625-4fc9-acea-aebe8dda2fb6","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/6bf05abc-7625-4fc9-acea-aebe8dda2fb6"}
+[29/192] Opening: https://www.dice.com/job-detail/0a359d2e-4fb4-46c1-8b8b-40eb5ee4fc21
+2025-09-23T16:14:15.354Z [1] goto → https://www.dice.com/job-detail/0a359d2e-4fb4-46c1-8b8b-40eb5ee4fc21
+2025-09-23T16:14:19.176Z [1] loaded job in 0ms
+2025-09-23T16:14:19.177Z [1] loaded job in 1ms
+2025-09-23T16:14:21.590Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:14:41.708Z [1] apply page ready in 19148ms URL=https://www.dice.com/job-detail/0a359d2e-4fb4-46c1-8b8b-40eb5ee4fc21
+2025-09-23T16:14:41.709Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:14:45.329Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:14:45.330Z [1] uploadResumeIfNeeded → 3621ms
+2025-09-23T16:14:45.342Z [1] fillBasics → done
+2025-09-23T16:14:45.342Z [1] fillBasics → 12ms
+2025-09-23T16:14:48.195Z [1] clickNextSteps → advanced 2853ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/0a359d2e-4fb4-46c1-8b8b-40eb5ee4fc21","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/0a359d2e-4fb4-46c1-8b8b-40eb5ee4fc21"}
+[30/192] Opening: https://www.dice.com/job-detail/443f6c6a-5416-4922-a7ac-483c41719f96
+2025-09-23T16:14:55.582Z [1] goto → https://www.dice.com/job-detail/443f6c6a-5416-4922-a7ac-483c41719f96
+2025-09-23T16:14:59.093Z [1] loaded job in 0ms
+2025-09-23T16:14:59.093Z [1] loaded job in 1ms
+2025-09-23T16:15:01.506Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:15:21.689Z [1] apply page ready in 19211ms URL=https://www.dice.com/job-detail/443f6c6a-5416-4922-a7ac-483c41719f96
+2025-09-23T16:15:21.689Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:15:25.326Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:15:25.326Z [1] uploadResumeIfNeeded → 3636ms
+2025-09-23T16:15:25.356Z [1] fillBasics → done
+2025-09-23T16:15:25.357Z [1] fillBasics → 31ms
+2025-09-23T16:15:28.195Z [1] clickNextSteps → advanced 2838ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/443f6c6a-5416-4922-a7ac-483c41719f96","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/443f6c6a-5416-4922-a7ac-483c41719f96"}
+[31/192] Opening: https://www.dice.com/job-detail/0f427108-60ac-4afa-8157-ca9f46925fff
+2025-09-23T16:15:35.961Z [1] goto → https://www.dice.com/job-detail/0f427108-60ac-4afa-8157-ca9f46925fff
+2025-09-23T16:15:39.843Z [1] loaded job in 0ms
+2025-09-23T16:15:39.844Z [1] loaded job in 1ms
+2025-09-23T16:15:42.257Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:16:02.434Z [1] apply page ready in 19204ms URL=https://www.dice.com/job-detail/0f427108-60ac-4afa-8157-ca9f46925fff
+2025-09-23T16:16:02.434Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:16:06.061Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:16:06.061Z [1] uploadResumeIfNeeded → 3627ms
+2025-09-23T16:16:06.086Z [1] fillBasics → done
+2025-09-23T16:16:06.086Z [1] fillBasics → 24ms
+2025-09-23T16:16:09.005Z [1] clickNextSteps → advanced 2918ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/0f427108-60ac-4afa-8157-ca9f46925fff","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/0f427108-60ac-4afa-8157-ca9f46925fff"}
+[32/192] Opening: https://www.dice.com/job-detail/55598924-c7ec-4c15-8a30-9060bb086be9
+2025-09-23T16:16:16.706Z [1] goto → https://www.dice.com/job-detail/55598924-c7ec-4c15-8a30-9060bb086be9
+2025-09-23T16:16:20.774Z [1] loaded job in 0ms
+2025-09-23T16:16:20.774Z [1] loaded job in 1ms
+2025-09-23T16:16:23.188Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:16:43.451Z [1] apply page ready in 19278ms URL=https://www.dice.com/job-detail/55598924-c7ec-4c15-8a30-9060bb086be9
+2025-09-23T16:16:43.451Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:16:47.087Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:16:47.087Z [1] uploadResumeIfNeeded → 3635ms
+2025-09-23T16:16:47.114Z [1] fillBasics → done
+2025-09-23T16:16:47.114Z [1] fillBasics → 27ms
+2025-09-23T16:16:49.954Z [1] clickNextSteps → advanced 2840ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/55598924-c7ec-4c15-8a30-9060bb086be9","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/55598924-c7ec-4c15-8a30-9060bb086be9"}
+[33/192] Opening: https://www.dice.com/job-detail/341910c5-e73d-4f74-92a9-c2e7eb1f5377
+2025-09-23T16:16:57.247Z [1] goto → https://www.dice.com/job-detail/341910c5-e73d-4f74-92a9-c2e7eb1f5377
+2025-09-23T16:17:00.550Z [1] loaded job in 0ms
+2025-09-23T16:17:00.550Z [1] loaded job in 1ms
+2025-09-23T16:17:02.964Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:17:58.793Z [1] apply page ready in 54730ms URL=https://www.dice.com/job-detail/341910c5-e73d-4f74-92a9-c2e7eb1f5377
+2025-09-23T16:17:58.793Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:18:02.425Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:18:02.425Z [1] uploadResumeIfNeeded → 3632ms
+2025-09-23T16:18:02.440Z [1] fillBasics → done
+2025-09-23T16:18:02.440Z [1] fillBasics → 14ms
+2025-09-23T16:18:05.291Z [1] clickNextSteps → advanced 2850ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/341910c5-e73d-4f74-92a9-c2e7eb1f5377","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/341910c5-e73d-4f74-92a9-c2e7eb1f5377"}
+[34/192] Opening: https://www.dice.com/job-detail/bb9e24fc-1a28-482b-947b-4130df0eb595
+2025-09-23T16:18:13.043Z [1] goto → https://www.dice.com/job-detail/bb9e24fc-1a28-482b-947b-4130df0eb595
+2025-09-23T16:18:16.753Z [1] loaded job in 0ms
+2025-09-23T16:18:16.753Z [1] loaded job in 1ms
+2025-09-23T16:18:19.169Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:18:39.352Z [1] apply page ready in 19183ms URL=https://www.dice.com/job-detail/bb9e24fc-1a28-482b-947b-4130df0eb595
+2025-09-23T16:18:39.352Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:18:42.983Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:18:42.983Z [1] uploadResumeIfNeeded → 3631ms
+2025-09-23T16:18:43.004Z [1] fillBasics → done
+2025-09-23T16:18:43.005Z [1] fillBasics → 22ms
+2025-09-23T16:18:46.019Z [1] clickNextSteps → advanced 3014ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/bb9e24fc-1a28-482b-947b-4130df0eb595","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/bb9e24fc-1a28-482b-947b-4130df0eb595"}
+[35/192] Opening: https://www.dice.com/job-detail/43d1f707-8a69-493a-a4c1-3a74f5711eaa
+2025-09-23T16:18:53.738Z [1] goto → https://www.dice.com/job-detail/43d1f707-8a69-493a-a4c1-3a74f5711eaa
+2025-09-23T16:18:57.375Z [1] loaded job in 0ms
+2025-09-23T16:18:57.376Z [1] loaded job in 1ms
+2025-09-23T16:18:59.792Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:19:20.049Z [1] apply page ready in 19251ms URL=https://www.dice.com/job-detail/43d1f707-8a69-493a-a4c1-3a74f5711eaa
+2025-09-23T16:19:20.049Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:19:23.683Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:19:23.683Z [1] uploadResumeIfNeeded → 3634ms
+2025-09-23T16:19:23.706Z [1] fillBasics → done
+2025-09-23T16:19:23.707Z [1] fillBasics → 23ms
+2025-09-23T16:19:26.580Z [1] clickNextSteps → advanced 2873ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/43d1f707-8a69-493a-a4c1-3a74f5711eaa","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/43d1f707-8a69-493a-a4c1-3a74f5711eaa"}
+[36/192] Opening: https://www.dice.com/job-detail/8dcb49d5-0744-49b1-ab77-7ca0f4846be3
+2025-09-23T16:19:34.151Z [1] goto → https://www.dice.com/job-detail/8dcb49d5-0744-49b1-ab77-7ca0f4846be3
+2025-09-23T16:19:37.885Z [1] loaded job in 0ms
+2025-09-23T16:19:37.885Z [1] loaded job in 1ms
+2025-09-23T16:19:40.301Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:20:00.558Z [1] apply page ready in 19259ms URL=https://www.dice.com/job-detail/8dcb49d5-0744-49b1-ab77-7ca0f4846be3
+2025-09-23T16:20:00.558Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:20:04.200Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:20:04.200Z [1] uploadResumeIfNeeded → 3642ms
+2025-09-23T16:20:04.229Z [1] fillBasics → done
+2025-09-23T16:20:04.230Z [1] fillBasics → 30ms
+2025-09-23T16:20:07.086Z [1] clickNextSteps → advanced 2856ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/8dcb49d5-0744-49b1-ab77-7ca0f4846be3","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/8dcb49d5-0744-49b1-ab77-7ca0f4846be3"}
+[37/192] Opening: https://www.dice.com/job-detail/4bb7497b-1cd1-4c65-beb6-94b89ac1edac
+2025-09-23T16:20:14.912Z [1] goto → https://www.dice.com/job-detail/4bb7497b-1cd1-4c65-beb6-94b89ac1edac
+2025-09-23T16:20:19.036Z [1] loaded job in 0ms
+2025-09-23T16:20:19.036Z [1] loaded job in 1ms
+2025-09-23T16:20:21.452Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:20:41.652Z [1] apply page ready in 19226ms URL=https://www.dice.com/job-detail/4bb7497b-1cd1-4c65-beb6-94b89ac1edac
+2025-09-23T16:20:41.652Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:20:45.284Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:20:45.284Z [1] uploadResumeIfNeeded → 3631ms
+2025-09-23T16:20:45.307Z [1] fillBasics → done
+2025-09-23T16:20:45.308Z [1] fillBasics → 24ms
+2025-09-23T16:20:48.171Z [1] clickNextSteps → advanced 2863ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/4bb7497b-1cd1-4c65-beb6-94b89ac1edac","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/4bb7497b-1cd1-4c65-beb6-94b89ac1edac"}
+[38/192] Opening: https://www.dice.com/job-detail/17bcb0ce-7e4b-4cf4-bd6e-447db97193e5
+2025-09-23T16:20:55.903Z [1] goto → https://www.dice.com/job-detail/17bcb0ce-7e4b-4cf4-bd6e-447db97193e5
+2025-09-23T16:20:59.297Z [1] loaded job in 0ms
+2025-09-23T16:20:59.297Z [1] loaded job in 1ms
+2025-09-23T16:21:01.713Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:21:21.970Z [1] apply page ready in 19257ms URL=https://www.dice.com/job-detail/17bcb0ce-7e4b-4cf4-bd6e-447db97193e5
+2025-09-23T16:21:21.970Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:21:25.599Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:21:25.599Z [1] uploadResumeIfNeeded → 3629ms
+2025-09-23T16:21:25.624Z [1] fillBasics → done
+2025-09-23T16:21:25.624Z [1] fillBasics → 25ms
+2025-09-23T16:21:28.483Z [1] clickNextSteps → advanced 2859ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/17bcb0ce-7e4b-4cf4-bd6e-447db97193e5","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/17bcb0ce-7e4b-4cf4-bd6e-447db97193e5"}
+[39/192] Opening: https://www.dice.com/job-detail/60c6c1df-be9b-4bbb-bf9e-7bc2cfa348cb
+2025-09-23T16:21:35.908Z [1] goto → https://www.dice.com/job-detail/60c6c1df-be9b-4bbb-bf9e-7bc2cfa348cb
+2025-09-23T16:21:39.328Z [1] loaded job in 0ms
+2025-09-23T16:21:39.328Z [1] loaded job in 1ms
+2025-09-23T16:21:41.743Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:22:01.937Z [1] apply page ready in 19211ms URL=https://www.dice.com/job-detail/60c6c1df-be9b-4bbb-bf9e-7bc2cfa348cb
+2025-09-23T16:22:01.937Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:22:05.572Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:22:05.572Z [1] uploadResumeIfNeeded → 3634ms
+2025-09-23T16:22:05.608Z [1] fillBasics → done
+2025-09-23T16:22:05.608Z [1] fillBasics → 36ms
+2025-09-23T16:22:08.488Z [1] clickNextSteps → advanced 2880ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/60c6c1df-be9b-4bbb-bf9e-7bc2cfa348cb","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/60c6c1df-be9b-4bbb-bf9e-7bc2cfa348cb"}
+[40/192] Opening: https://www.dice.com/job-detail/4678f8b9-bf87-4f33-bb1d-a2be457e5e99
+2025-09-23T16:22:16.688Z [1] goto → https://www.dice.com/job-detail/4678f8b9-bf87-4f33-bb1d-a2be457e5e99
+2025-09-23T16:22:20.105Z [1] loaded job in 0ms
+2025-09-23T16:22:20.105Z [1] loaded job in 1ms
+2025-09-23T16:22:22.566Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:22:42.815Z [1] apply page ready in 19242ms URL=https://www.dice.com/job-detail/4678f8b9-bf87-4f33-bb1d-a2be457e5e99
+2025-09-23T16:22:42.815Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:22:46.447Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:22:46.447Z [1] uploadResumeIfNeeded → 3632ms
+2025-09-23T16:22:46.465Z [1] fillBasics → done
+2025-09-23T16:22:46.465Z [1] fillBasics → 18ms
+2025-09-23T16:22:49.303Z [1] clickNextSteps → advanced 2838ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/4678f8b9-bf87-4f33-bb1d-a2be457e5e99","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/4678f8b9-bf87-4f33-bb1d-a2be457e5e99"}
+[41/192] Opening: https://www.dice.com/job-detail/5469ea8f-5d5c-478c-9eb5-ab6644cf1cc6
+2025-09-23T16:22:56.957Z [1] goto → https://www.dice.com/job-detail/5469ea8f-5d5c-478c-9eb5-ab6644cf1cc6
+2025-09-23T16:23:00.256Z [1] loaded job in 0ms
+2025-09-23T16:23:00.256Z [1] loaded job in 1ms
+2025-09-23T16:23:02.671Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:23:22.865Z [1] apply page ready in 19230ms URL=https://www.dice.com/job-detail/5469ea8f-5d5c-478c-9eb5-ab6644cf1cc6
+2025-09-23T16:23:22.865Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:23:26.512Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:23:26.512Z [1] uploadResumeIfNeeded → 3647ms
+2025-09-23T16:23:26.540Z [1] fillBasics → done
+2025-09-23T16:23:26.541Z [1] fillBasics → 29ms
+2025-09-23T16:23:29.398Z [1] clickNextSteps → advanced 2857ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/5469ea8f-5d5c-478c-9eb5-ab6644cf1cc6","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/5469ea8f-5d5c-478c-9eb5-ab6644cf1cc6"}
+[42/192] Opening: https://www.dice.com/job-detail/bcf3e0aa-f4c4-4999-8b97-2840c7dcf8f3
+2025-09-23T16:23:37.208Z [1] goto → https://www.dice.com/job-detail/bcf3e0aa-f4c4-4999-8b97-2840c7dcf8f3
+2025-09-23T16:23:40.877Z [1] loaded job in 0ms
+2025-09-23T16:23:40.877Z [1] loaded job in 1ms
+2025-09-23T16:23:43.291Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:24:03.510Z [1] apply page ready in 19180ms URL=https://www.dice.com/job-detail/bcf3e0aa-f4c4-4999-8b97-2840c7dcf8f3
+2025-09-23T16:24:03.510Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:24:07.138Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:24:07.139Z [1] uploadResumeIfNeeded → 3629ms
+2025-09-23T16:24:07.162Z [1] fillBasics → done
+2025-09-23T16:24:07.163Z [1] fillBasics → 24ms
+2025-09-23T16:24:10.041Z [1] clickNextSteps → advanced 2878ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/bcf3e0aa-f4c4-4999-8b97-2840c7dcf8f3","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/bcf3e0aa-f4c4-4999-8b97-2840c7dcf8f3"}
+[43/192] Opening: https://www.dice.com/job-detail/e8197fdb-9b92-4015-8150-df03a4bbbce3
+2025-09-23T16:24:17.938Z [1] goto → https://www.dice.com/job-detail/e8197fdb-9b92-4015-8150-df03a4bbbce3
+2025-09-23T16:24:21.438Z [1] loaded job in 0ms
+2025-09-23T16:24:21.438Z [1] loaded job in 1ms
+2025-09-23T16:24:23.855Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:24:44.143Z [1] apply page ready in 19322ms URL=https://www.dice.com/job-detail/e8197fdb-9b92-4015-8150-df03a4bbbce3
+2025-09-23T16:24:44.143Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:24:47.777Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:24:47.777Z [1] uploadResumeIfNeeded → 3634ms
+2025-09-23T16:24:47.808Z [1] fillBasics → done
+2025-09-23T16:24:47.809Z [1] fillBasics → 32ms
+2025-09-23T16:24:50.667Z [1] clickNextSteps → advanced 2858ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/e8197fdb-9b92-4015-8150-df03a4bbbce3","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/e8197fdb-9b92-4015-8150-df03a4bbbce3"}
+[44/192] Opening: https://www.dice.com/job-detail/5dc130a6-0c31-4114-813f-d3f978587f20
+2025-09-23T16:24:58.493Z [1] goto → https://www.dice.com/job-detail/5dc130a6-0c31-4114-813f-d3f978587f20
+2025-09-23T16:25:01.957Z [1] loaded job in 0ms
+2025-09-23T16:25:01.957Z [1] loaded job in 1ms
+2025-09-23T16:25:04.372Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:25:24.552Z [1] apply page ready in 19190ms URL=https://www.dice.com/job-detail/5dc130a6-0c31-4114-813f-d3f978587f20
+2025-09-23T16:25:24.552Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:25:28.184Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:25:28.184Z [1] uploadResumeIfNeeded → 3632ms
+2025-09-23T16:25:28.206Z [1] fillBasics → done
+2025-09-23T16:25:28.206Z [1] fillBasics → 22ms
+2025-09-23T16:25:31.064Z [1] clickNextSteps → advanced 2857ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/5dc130a6-0c31-4114-813f-d3f978587f20","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/5dc130a6-0c31-4114-813f-d3f978587f20"}
+[45/192] Opening: https://www.dice.com/job-detail/de35bff7-9b93-46a6-9a50-25b2287258cd
+2025-09-23T16:25:38.745Z [1] goto → https://www.dice.com/job-detail/de35bff7-9b93-46a6-9a50-25b2287258cd
+2025-09-23T16:25:42.137Z [1] loaded job in 0ms
+2025-09-23T16:25:42.138Z [1] loaded job in 1ms
+2025-09-23T16:25:44.559Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:26:04.820Z [1] apply page ready in 19196ms URL=https://www.dice.com/job-detail/de35bff7-9b93-46a6-9a50-25b2287258cd
+2025-09-23T16:26:04.820Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:26:08.470Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:26:08.470Z [1] uploadResumeIfNeeded → 3649ms
+2025-09-23T16:26:08.514Z [1] fillBasics → done
+2025-09-23T16:26:08.514Z [1] fillBasics → 44ms
+2025-09-23T16:26:11.416Z [1] clickNextSteps → advanced 2901ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/de35bff7-9b93-46a6-9a50-25b2287258cd","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/de35bff7-9b93-46a6-9a50-25b2287258cd"}
+[46/192] Opening: https://www.dice.com/job-detail/81095890-c07b-4c45-8299-754e08871ba7
+2025-09-23T16:26:19.095Z [1] goto → https://www.dice.com/job-detail/81095890-c07b-4c45-8299-754e08871ba7
+2025-09-23T16:26:22.621Z [1] loaded job in 0ms
+2025-09-23T16:26:22.621Z [1] loaded job in 1ms
+2025-09-23T16:26:25.033Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:26:45.184Z [1] apply page ready in 19192ms URL=https://www.dice.com/job-detail/81095890-c07b-4c45-8299-754e08871ba7
+2025-09-23T16:26:45.184Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:26:48.818Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:26:48.818Z [1] uploadResumeIfNeeded → 3633ms
+2025-09-23T16:26:48.841Z [1] fillBasics → done
+2025-09-23T16:26:48.842Z [1] fillBasics → 24ms
+2025-09-23T16:26:51.731Z [1] clickNextSteps → advanced 2889ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/81095890-c07b-4c45-8299-754e08871ba7","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/81095890-c07b-4c45-8299-754e08871ba7"}
+[47/192] Opening: https://www.dice.com/job-detail/1b7b8d58-7ede-42b9-bd72-997f3799e304
+2025-09-23T16:26:59.015Z [1] goto → https://www.dice.com/job-detail/1b7b8d58-7ede-42b9-bd72-997f3799e304
+2025-09-23T16:27:02.585Z [1] loaded job in 0ms
+2025-09-23T16:27:02.585Z [1] loaded job in 1ms
+2025-09-23T16:27:05.001Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:27:25.254Z [1] apply page ready in 19264ms URL=https://www.dice.com/job-detail/1b7b8d58-7ede-42b9-bd72-997f3799e304
+2025-09-23T16:27:25.255Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:27:28.885Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:27:28.885Z [1] uploadResumeIfNeeded → 3630ms
+2025-09-23T16:27:28.910Z [1] fillBasics → done
+2025-09-23T16:27:28.910Z [1] fillBasics → 24ms
+2025-09-23T16:27:31.816Z [1] clickNextSteps → advanced 2905ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/1b7b8d58-7ede-42b9-bd72-997f3799e304","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/1b7b8d58-7ede-42b9-bd72-997f3799e304"}
+[48/192] Opening: https://www.dice.com/job-detail/70ffbb19-ebdd-49a4-9207-f9c92dc3bc2b
+2025-09-23T16:27:39.500Z [1] goto → https://www.dice.com/job-detail/70ffbb19-ebdd-49a4-9207-f9c92dc3bc2b
+2025-09-23T16:27:42.850Z [1] loaded job in 0ms
+2025-09-23T16:27:42.850Z [1] loaded job in 1ms
+2025-09-23T16:27:45.264Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:28:05.494Z [1] apply page ready in 19260ms URL=https://www.dice.com/job-detail/70ffbb19-ebdd-49a4-9207-f9c92dc3bc2b
+2025-09-23T16:28:05.495Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:28:09.140Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:28:09.140Z [1] uploadResumeIfNeeded → 3645ms
+2025-09-23T16:28:09.157Z [1] fillBasics → done
+2025-09-23T16:28:09.157Z [1] fillBasics → 17ms
+2025-09-23T16:28:12.033Z [1] clickNextSteps → advanced 2876ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/70ffbb19-ebdd-49a4-9207-f9c92dc3bc2b","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/70ffbb19-ebdd-49a4-9207-f9c92dc3bc2b"}
+[49/192] Opening: https://www.dice.com/job-detail/2d570a63-6231-4cd8-93d6-dc45bdcc36a4
+2025-09-23T16:28:19.894Z [1] goto → https://www.dice.com/job-detail/2d570a63-6231-4cd8-93d6-dc45bdcc36a4
+2025-09-23T16:28:23.291Z [1] loaded job in 0ms
+2025-09-23T16:28:23.291Z [1] loaded job in 1ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/2d570a63-6231-4cd8-93d6-dc45bdcc36a4","error":"Apply button not found/visible on this posting."}
+[49] apply-dice exited with 2
+[50/192] Opening: https://www.dice.com/job-detail/a5be5b18-4cb3-4ccc-a928-6f593a6f4130
+2025-09-23T16:28:34.399Z [1] goto → https://www.dice.com/job-detail/a5be5b18-4cb3-4ccc-a928-6f593a6f4130
+2025-09-23T16:28:37.814Z [1] loaded job in 0ms
+2025-09-23T16:28:37.814Z [1] loaded job in 1ms
+2025-09-23T16:28:40.245Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:29:00.543Z [1] apply page ready in 19120ms URL=https://www.dice.com/job-detail/a5be5b18-4cb3-4ccc-a928-6f593a6f4130
+2025-09-23T16:29:00.543Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:29:04.166Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:29:04.166Z [1] uploadResumeIfNeeded → 3623ms
+2025-09-23T16:29:04.183Z [1] fillBasics → done
+2025-09-23T16:29:04.183Z [1] fillBasics → 16ms
+2025-09-23T16:29:07.188Z [1] clickNextSteps → advanced 3005ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/a5be5b18-4cb3-4ccc-a928-6f593a6f4130","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/a5be5b18-4cb3-4ccc-a928-6f593a6f4130"}
+[51/192] Opening: https://www.dice.com/job-detail/8f6fe47b-9a5f-4aa9-aa30-486c93d952b8
+2025-09-23T16:29:14.934Z [1] goto → https://www.dice.com/job-detail/8f6fe47b-9a5f-4aa9-aa30-486c93d952b8
+2025-09-23T16:29:18.308Z [1] loaded job in 0ms
+2025-09-23T16:29:18.308Z [1] loaded job in 1ms
+2025-09-23T16:29:20.723Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:29:40.865Z [1] apply page ready in 19180ms URL=https://www.dice.com/job-detail/8f6fe47b-9a5f-4aa9-aa30-486c93d952b8
+2025-09-23T16:29:40.865Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:29:44.501Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:29:44.501Z [1] uploadResumeIfNeeded → 3635ms
+2025-09-23T16:29:44.527Z [1] fillBasics → done
+2025-09-23T16:29:44.527Z [1] fillBasics → 26ms
+2025-09-23T16:29:47.503Z [1] clickNextSteps → advanced 2975ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/8f6fe47b-9a5f-4aa9-aa30-486c93d952b8","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/8f6fe47b-9a5f-4aa9-aa30-486c93d952b8"}
+[52/192] Opening: https://www.dice.com/job-detail/9e25fb2d-7f66-41d1-b4cd-a44f9a9cad62
+2025-09-23T16:29:54.969Z [1] goto → https://www.dice.com/job-detail/9e25fb2d-7f66-41d1-b4cd-a44f9a9cad62
+2025-09-23T16:29:58.763Z [1] loaded job in 0ms
+2025-09-23T16:29:58.764Z [1] loaded job in 1ms
+2025-09-23T16:30:01.189Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:30:21.688Z [1] apply page ready in 19335ms URL=https://www.dice.com/job-detail/9e25fb2d-7f66-41d1-b4cd-a44f9a9cad62
+2025-09-23T16:30:21.688Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/9e25fb2d-7f66-41d1-b4cd-a44f9a9cad62","error":"locator.count: Target page, context or browser has been closed"}
+[52] apply-dice exited with 2
+[53/192] Opening: https://www.dice.com/job-detail/0aec3870-d280-4398-aed5-af81dcd7a24b
+2025-09-23T16:30:22.959Z [1] goto → https://www.dice.com/job-detail/0aec3870-d280-4398-aed5-af81dcd7a24b
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/0aec3870-d280-4398-aed5-af81dcd7a24b","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/0aec3870-d280-4398-aed5-af81dcd7a24b\", waiting until \"domcontentloaded\"\n"}
+[53] apply-dice exited with 2
+[54/192] Opening: https://www.dice.com/job-detail/7b1e7305-3565-4c9a-b7de-fb3ccdbe5f5f
+2025-09-23T16:30:24.207Z [1] goto → https://www.dice.com/job-detail/7b1e7305-3565-4c9a-b7de-fb3ccdbe5f5f
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/7b1e7305-3565-4c9a-b7de-fb3ccdbe5f5f","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/7b1e7305-3565-4c9a-b7de-fb3ccdbe5f5f\", waiting until \"domcontentloaded\"\n"}
+[54] apply-dice exited with 2
+[55/192] Opening: https://www.dice.com/job-detail/a05bfbee-a596-4ea6-baaf-039f085de78a
+2025-09-23T16:30:25.448Z [1] goto → https://www.dice.com/job-detail/a05bfbee-a596-4ea6-baaf-039f085de78a
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/a05bfbee-a596-4ea6-baaf-039f085de78a","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/a05bfbee-a596-4ea6-baaf-039f085de78a\", waiting until \"domcontentloaded\"\n"}
+[55] apply-dice exited with 2
+[56/192] Opening: https://www.dice.com/job-detail/a015757f-1138-4fdd-b12d-3cbd77a46805
+2025-09-23T16:30:26.745Z [1] goto → https://www.dice.com/job-detail/a015757f-1138-4fdd-b12d-3cbd77a46805
+2025-09-23T16:30:30.202Z [1] loaded job in 0ms
+2025-09-23T16:30:30.202Z [1] loaded job in 1ms
+2025-09-23T16:30:32.621Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:30:52.889Z [1] apply page ready in 19229ms URL=https://www.dice.com/job-detail/a015757f-1138-4fdd-b12d-3cbd77a46805
+2025-09-23T16:30:52.889Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:30:56.533Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:30:56.533Z [1] uploadResumeIfNeeded → 3644ms
+2025-09-23T16:30:56.564Z [1] fillBasics → done
+2025-09-23T16:30:56.564Z [1] fillBasics → 31ms
+2025-09-23T16:30:59.573Z [1] clickNextSteps → advanced 3008ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/a015757f-1138-4fdd-b12d-3cbd77a46805","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/a015757f-1138-4fdd-b12d-3cbd77a46805"}
+[57/192] Opening: https://www.dice.com/job-detail/2f65b60a-ee87-41b0-927d-70bca9c0a371
+2025-09-23T16:31:07.355Z [1] goto → https://www.dice.com/job-detail/2f65b60a-ee87-41b0-927d-70bca9c0a371
+2025-09-23T16:31:11.341Z [1] loaded job in 0ms
+2025-09-23T16:31:11.341Z [1] loaded job in 1ms
+2025-09-23T16:31:13.755Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:31:33.905Z [1] apply page ready in 19154ms URL=https://www.dice.com/job-detail/2f65b60a-ee87-41b0-927d-70bca9c0a371
+2025-09-23T16:31:33.905Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:31:37.546Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:31:37.546Z [1] uploadResumeIfNeeded → 3641ms
+2025-09-23T16:31:37.577Z [1] fillBasics → done
+2025-09-23T16:31:37.577Z [1] fillBasics → 30ms
+2025-09-23T16:31:40.515Z [1] clickNextSteps → advanced 2937ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/2f65b60a-ee87-41b0-927d-70bca9c0a371","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/2f65b60a-ee87-41b0-927d-70bca9c0a371"}
+[58/192] Opening: https://www.dice.com/job-detail/9a0199e0-7674-4b4f-8c55-4abc6d4927a9
+2025-09-23T16:31:47.845Z [1] goto → https://www.dice.com/job-detail/9a0199e0-7674-4b4f-8c55-4abc6d4927a9
+2025-09-23T16:31:51.310Z [1] loaded job in 0ms
+2025-09-23T16:31:51.310Z [1] loaded job in 1ms
+2025-09-23T16:31:53.719Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:32:13.829Z [1] apply page ready in 19148ms URL=https://www.dice.com/job-detail/9a0199e0-7674-4b4f-8c55-4abc6d4927a9
+2025-09-23T16:32:13.830Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:32:17.450Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:32:17.450Z [1] uploadResumeIfNeeded → 3620ms
+2025-09-23T16:32:17.463Z [1] fillBasics → done
+2025-09-23T16:32:17.463Z [1] fillBasics → 13ms
+2025-09-23T16:32:20.288Z [1] clickNextSteps → advanced 2825ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/9a0199e0-7674-4b4f-8c55-4abc6d4927a9","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/9a0199e0-7674-4b4f-8c55-4abc6d4927a9"}
+[59/192] Opening: https://www.dice.com/job-detail/f9c41805-950a-46f9-b31b-3dc991a99931
+2025-09-23T16:32:27.735Z [1] goto → https://www.dice.com/job-detail/f9c41805-950a-46f9-b31b-3dc991a99931
+2025-09-23T16:32:31.306Z [1] loaded job in 0ms
+2025-09-23T16:32:31.306Z [1] loaded job in 1ms
+2025-09-23T16:32:33.718Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:32:54.036Z [1] apply page ready in 19335ms URL=https://www.dice.com/job-detail/f9c41805-950a-46f9-b31b-3dc991a99931
+2025-09-23T16:32:54.036Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:32:57.658Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:32:57.658Z [1] uploadResumeIfNeeded → 3621ms
+2025-09-23T16:32:57.683Z [1] fillBasics → done
+2025-09-23T16:32:57.683Z [1] fillBasics → 25ms
+2025-09-23T16:33:00.544Z [1] clickNextSteps → advanced 2860ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/f9c41805-950a-46f9-b31b-3dc991a99931","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/f9c41805-950a-46f9-b31b-3dc991a99931"}
+[60/192] Opening: https://www.dice.com/job-detail/bc4dd779-065e-44dd-8184-32d95642146b
+2025-09-23T16:33:08.429Z [1] goto → https://www.dice.com/job-detail/bc4dd779-065e-44dd-8184-32d95642146b
+2025-09-23T16:33:11.889Z [1] loaded job in 0ms
+2025-09-23T16:33:11.889Z [1] loaded job in 1ms
+2025-09-23T16:33:14.301Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:33:34.375Z [1] apply page ready in 19109ms URL=https://www.dice.com/job-detail/bc4dd779-065e-44dd-8184-32d95642146b
+2025-09-23T16:33:34.375Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:33:38.002Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:33:38.002Z [1] uploadResumeIfNeeded → 3626ms
+2025-09-23T16:33:38.019Z [1] fillBasics → done
+2025-09-23T16:33:38.019Z [1] fillBasics → 17ms
+2025-09-23T16:33:41.008Z [1] clickNextSteps → advanced 2989ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/bc4dd779-065e-44dd-8184-32d95642146b","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/bc4dd779-065e-44dd-8184-32d95642146b"}
+[61/192] Opening: https://www.dice.com/job-detail/bb2ea987-201f-446d-a76a-476c832f53ad
+2025-09-23T16:33:49.030Z [1] goto → https://www.dice.com/job-detail/bb2ea987-201f-446d-a76a-476c832f53ad
+2025-09-23T16:33:52.397Z [1] loaded job in 0ms
+2025-09-23T16:33:52.398Z [1] loaded job in 1ms
+2025-09-23T16:33:54.816Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:34:15.001Z [1] apply page ready in 19163ms URL=https://www.dice.com/job-detail/bb2ea987-201f-446d-a76a-476c832f53ad
+2025-09-23T16:34:15.001Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:34:18.619Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:34:18.620Z [1] uploadResumeIfNeeded → 3619ms
+2025-09-23T16:34:18.632Z [1] fillBasics → done
+2025-09-23T16:34:18.632Z [1] fillBasics → 12ms
+2025-09-23T16:34:21.624Z [1] clickNextSteps → advanced 2992ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/bb2ea987-201f-446d-a76a-476c832f53ad","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/bb2ea987-201f-446d-a76a-476c832f53ad"}
+[62/192] Opening: https://www.dice.com/job-detail/09ebf834-44ef-4801-9245-2f02327cbd5a
+2025-09-23T16:34:29.205Z [1] goto → https://www.dice.com/job-detail/09ebf834-44ef-4801-9245-2f02327cbd5a
+2025-09-23T16:34:32.660Z [1] loaded job in 0ms
+2025-09-23T16:34:32.660Z [1] loaded job in 1ms
+2025-09-23T16:34:35.070Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:34:55.331Z [1] apply page ready in 19315ms URL=https://www.dice.com/job-detail/09ebf834-44ef-4801-9245-2f02327cbd5a
+2025-09-23T16:34:55.331Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:34:58.957Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:34:58.957Z [1] uploadResumeIfNeeded → 3625ms
+2025-09-23T16:34:58.969Z [1] fillBasics → done
+2025-09-23T16:34:58.969Z [1] fillBasics → 12ms
+2025-09-23T16:35:01.766Z [1] clickNextSteps → advanced 2796ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/09ebf834-44ef-4801-9245-2f02327cbd5a","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/09ebf834-44ef-4801-9245-2f02327cbd5a"}
+[63/192] Opening: https://www.dice.com/job-detail/34302757-af96-4a3d-bb47-ff5d78c6d9e0
+2025-09-23T16:35:09.237Z [1] goto → https://www.dice.com/job-detail/34302757-af96-4a3d-bb47-ff5d78c6d9e0
+2025-09-23T16:35:12.613Z [1] loaded job in 0ms
+2025-09-23T16:35:12.613Z [1] loaded job in 1ms
+2025-09-23T16:35:15.034Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:35:35.332Z [1] apply page ready in 19214ms URL=https://www.dice.com/job-detail/34302757-af96-4a3d-bb47-ff5d78c6d9e0
+2025-09-23T16:35:35.332Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:35:38.997Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:35:38.997Z [1] uploadResumeIfNeeded → 3664ms
+2025-09-23T16:35:39.011Z [1] fillBasics → done
+2025-09-23T16:35:39.012Z [1] fillBasics → 15ms
+2025-09-23T16:35:41.834Z [1] clickNextSteps → advanced 2822ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/34302757-af96-4a3d-bb47-ff5d78c6d9e0","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/34302757-af96-4a3d-bb47-ff5d78c6d9e0"}
+[64/192] Opening: https://www.dice.com/job-detail/d7699ca8-514c-4e65-acc5-0cb3970ef5b5
+2025-09-23T16:35:59.687Z [1] goto → https://www.dice.com/job-detail/d7699ca8-514c-4e65-acc5-0cb3970ef5b5
+2025-09-23T16:36:03.229Z [1] loaded job in 0ms
+2025-09-23T16:36:03.229Z [1] loaded job in 1ms
+2025-09-23T16:36:05.653Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:36:25.935Z [1] apply page ready in 19249ms URL=https://www.dice.com/job-detail/d7699ca8-514c-4e65-acc5-0cb3970ef5b5
+2025-09-23T16:36:25.935Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:36:29.571Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:36:29.571Z [1] uploadResumeIfNeeded → 3635ms
+2025-09-23T16:36:29.597Z [1] fillBasics → done
+2025-09-23T16:36:29.597Z [1] fillBasics → 26ms
+2025-09-23T16:36:32.433Z [1] clickNextSteps → advanced 2835ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/d7699ca8-514c-4e65-acc5-0cb3970ef5b5","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/d7699ca8-514c-4e65-acc5-0cb3970ef5b5"}
+[65/192] Opening: https://www.dice.com/job-detail/fe2f3428-9718-46e3-adcb-95a5ea31d402
+2025-09-23T16:36:49.910Z [1] goto → https://www.dice.com/job-detail/fe2f3428-9718-46e3-adcb-95a5ea31d402
+2025-09-23T16:36:53.538Z [1] loaded job in 0ms
+2025-09-23T16:36:53.539Z [1] loaded job in 1ms
+2025-09-23T16:36:55.958Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:37:16.071Z [1] apply page ready in 19071ms URL=https://www.dice.com/job-detail/fe2f3428-9718-46e3-adcb-95a5ea31d402
+2025-09-23T16:37:16.072Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:37:19.712Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:37:19.712Z [1] uploadResumeIfNeeded → 3640ms
+2025-09-23T16:37:19.747Z [1] fillBasics → done
+2025-09-23T16:37:19.748Z [1] fillBasics → 36ms
+2025-09-23T16:37:22.771Z [1] clickNextSteps → advanced 3023ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/fe2f3428-9718-46e3-adcb-95a5ea31d402","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/fe2f3428-9718-46e3-adcb-95a5ea31d402"}
+[66/192] Opening: https://www.dice.com/job-detail/ceff60d3-d91c-4eb1-ba31-fc4cfba564b3
+2025-09-23T16:37:40.364Z [1] goto → https://www.dice.com/job-detail/ceff60d3-d91c-4eb1-ba31-fc4cfba564b3
+2025-09-23T16:37:43.835Z [1] loaded job in 0ms
+2025-09-23T16:37:43.835Z [1] loaded job in 1ms
+2025-09-23T16:37:46.249Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:38:06.380Z [1] apply page ready in 19151ms URL=https://www.dice.com/job-detail/ceff60d3-d91c-4eb1-ba31-fc4cfba564b3
+2025-09-23T16:38:06.381Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/ceff60d3-d91c-4eb1-ba31-fc4cfba564b3","error":"locator.count: Target page, context or browser has been closed"}
+[66] apply-dice exited with 2
+[67/192] Opening: https://www.dice.com/job-detail/c1ce3f7f-5e7d-450e-9a40-75c5a79297a2
+2025-09-23T16:38:09.041Z [1] goto → https://www.dice.com/job-detail/c1ce3f7f-5e7d-450e-9a40-75c5a79297a2
+2025-09-23T16:38:12.688Z [1] loaded job in 0ms
+2025-09-23T16:38:12.688Z [1] loaded job in 1ms
+2025-09-23T16:38:15.151Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:38:35.385Z [1] apply page ready in 19146ms URL=https://www.dice.com/job-detail/c1ce3f7f-5e7d-450e-9a40-75c5a79297a2
+2025-09-23T16:38:35.386Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/c1ce3f7f-5e7d-450e-9a40-75c5a79297a2","error":"locator.count: Target page, context or browser has been closed"}
+[67] apply-dice exited with 2
+[68/192] Opening: https://www.dice.com/job-detail/f4a49a1b-ba0d-41d3-b62b-84a90f27e155
+2025-09-23T16:38:36.540Z [1] goto → https://www.dice.com/job-detail/f4a49a1b-ba0d-41d3-b62b-84a90f27e155
+2025-09-23T16:38:39.877Z [1] loaded job in 0ms
+2025-09-23T16:38:39.877Z [1] loaded job in 1ms
+2025-09-23T16:38:42.295Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:39:02.601Z [1] apply page ready in 19259ms URL=https://www.dice.com/job-detail/f4a49a1b-ba0d-41d3-b62b-84a90f27e155
+2025-09-23T16:39:02.601Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:39:06.245Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:39:06.246Z [1] uploadResumeIfNeeded → 3644ms
+2025-09-23T16:39:06.274Z [1] fillBasics → done
+2025-09-23T16:39:06.274Z [1] fillBasics → 28ms
+2025-09-23T16:39:09.353Z [1] clickNextSteps → advanced 3078ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/f4a49a1b-ba0d-41d3-b62b-84a90f27e155","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/f4a49a1b-ba0d-41d3-b62b-84a90f27e155"}
+[69/192] Opening: https://www.dice.com/job-detail/4d573db7-5f57-4b29-93d3-88508fa4db2b
+2025-09-23T16:39:27.348Z [1] goto → https://www.dice.com/job-detail/4d573db7-5f57-4b29-93d3-88508fa4db2b
+2025-09-23T16:39:30.949Z [1] loaded job in 0ms
+2025-09-23T16:39:30.950Z [1] loaded job in 1ms
+2025-09-23T16:39:33.365Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:39:53.605Z [1] apply page ready in 19237ms URL=https://www.dice.com/job-detail/4d573db7-5f57-4b29-93d3-88508fa4db2b
+2025-09-23T16:39:53.606Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:39:57.233Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:39:57.233Z [1] uploadResumeIfNeeded → 3627ms
+2025-09-23T16:39:57.253Z [1] fillBasics → done
+2025-09-23T16:39:57.253Z [1] fillBasics → 20ms
+2025-09-23T16:40:00.075Z [1] clickNextSteps → advanced 2821ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/4d573db7-5f57-4b29-93d3-88508fa4db2b","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/4d573db7-5f57-4b29-93d3-88508fa4db2b"}
+[70/192] Opening: https://www.dice.com/job-detail/73fd5e0b-781f-4233-8ce9-729f6fa18c5d
+2025-09-23T16:40:07.865Z [1] goto → https://www.dice.com/job-detail/73fd5e0b-781f-4233-8ce9-729f6fa18c5d
+2025-09-23T16:40:11.511Z [1] loaded job in 0ms
+2025-09-23T16:40:11.511Z [1] loaded job in 1ms
+2025-09-23T16:40:13.927Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:40:34.227Z [1] apply page ready in 19318ms URL=https://www.dice.com/job-detail/73fd5e0b-781f-4233-8ce9-729f6fa18c5d
+2025-09-23T16:40:34.227Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:40:37.854Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:40:37.854Z [1] uploadResumeIfNeeded → 3626ms
+2025-09-23T16:40:37.870Z [1] fillBasics → done
+2025-09-23T16:40:37.870Z [1] fillBasics → 16ms
+2025-09-23T16:40:40.717Z [1] clickNextSteps → advanced 2847ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/73fd5e0b-781f-4233-8ce9-729f6fa18c5d","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/73fd5e0b-781f-4233-8ce9-729f6fa18c5d"}
+[71/192] Opening: https://www.dice.com/job-detail/4cc8a8dd-7ee4-4e75-a482-bcdbf92ba0fe
+2025-09-23T16:40:48.478Z [1] goto → https://www.dice.com/job-detail/4cc8a8dd-7ee4-4e75-a482-bcdbf92ba0fe
+2025-09-23T16:40:52.121Z [1] loaded job in 0ms
+2025-09-23T16:40:52.122Z [1] loaded job in 1ms
+2025-09-23T16:40:54.538Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:41:14.769Z [1] apply page ready in 19244ms URL=https://www.dice.com/job-detail/4cc8a8dd-7ee4-4e75-a482-bcdbf92ba0fe
+2025-09-23T16:41:14.769Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:41:18.393Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:41:18.393Z [1] uploadResumeIfNeeded → 3624ms
+2025-09-23T16:41:18.411Z [1] fillBasics → done
+2025-09-23T16:41:18.411Z [1] fillBasics → 18ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/4cc8a8dd-7ee4-4e75-a482-bcdbf92ba0fe","error":"mouse.wheel: Target page, context or browser has been closed"}
+[71] apply-dice exited with 2
+[72/192] Opening: https://www.dice.com/job-detail/2c75b619-8ca7-4704-b88a-0512756660ac
+2025-09-23T16:41:21.234Z [1] goto → https://www.dice.com/job-detail/2c75b619-8ca7-4704-b88a-0512756660ac
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/2c75b619-8ca7-4704-b88a-0512756660ac","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/2c75b619-8ca7-4704-b88a-0512756660ac\", waiting until \"domcontentloaded\"\n"}
+[72] apply-dice exited with 2
+[73/192] Opening: https://www.dice.com/job-detail/ec1938cd-39a8-426a-84e2-dff1bc10227f
+2025-09-23T16:41:22.548Z [1] goto → https://www.dice.com/job-detail/ec1938cd-39a8-426a-84e2-dff1bc10227f
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/ec1938cd-39a8-426a-84e2-dff1bc10227f","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/ec1938cd-39a8-426a-84e2-dff1bc10227f\", waiting until \"domcontentloaded\"\n"}
+[73] apply-dice exited with 2
+[74/192] Opening: https://www.dice.com/job-detail/a32771b7-0864-47d4-afd9-e5e7bc16b00e
+2025-09-23T16:41:23.853Z [1] goto → https://www.dice.com/job-detail/a32771b7-0864-47d4-afd9-e5e7bc16b00e
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/a32771b7-0864-47d4-afd9-e5e7bc16b00e","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/a32771b7-0864-47d4-afd9-e5e7bc16b00e\", waiting until \"domcontentloaded\"\n"}
+[74] apply-dice exited with 2
+[75/192] Opening: https://www.dice.com/job-detail/68c80148-f97e-403d-8120-f66a013ac1ac
+2025-09-23T16:41:25.115Z [1] goto → https://www.dice.com/job-detail/68c80148-f97e-403d-8120-f66a013ac1ac
+2025-09-23T16:41:28.646Z [1] loaded job in 0ms
+2025-09-23T16:41:28.646Z [1] loaded job in 1ms
+2025-09-23T16:41:31.057Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:41:51.249Z [1] apply page ready in 19224ms URL=https://www.dice.com/job-detail/68c80148-f97e-403d-8120-f66a013ac1ac
+2025-09-23T16:41:51.249Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:41:54.882Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:41:54.883Z [1] uploadResumeIfNeeded → 3634ms
+2025-09-23T16:41:54.898Z [1] fillBasics → done
+2025-09-23T16:41:54.898Z [1] fillBasics → 15ms
+2025-09-23T16:41:57.638Z [1] clickNextSteps → advanced 2740ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/68c80148-f97e-403d-8120-f66a013ac1ac","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/68c80148-f97e-403d-8120-f66a013ac1ac"}
+[76/192] Opening: https://www.dice.com/job-detail/3ae7cc59-74e8-467a-ac89-2728a9a35c15
+2025-09-23T16:42:05.415Z [1] goto → https://www.dice.com/job-detail/3ae7cc59-74e8-467a-ac89-2728a9a35c15
+2025-09-23T16:42:09.672Z [1] loaded job in 0ms
+2025-09-23T16:42:09.673Z [1] loaded job in 1ms
+2025-09-23T16:42:12.087Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:42:32.242Z [1] apply page ready in 19161ms URL=https://www.dice.com/job-detail/3ae7cc59-74e8-467a-ac89-2728a9a35c15
+2025-09-23T16:42:32.243Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:42:35.872Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:42:35.872Z [1] uploadResumeIfNeeded → 3629ms
+2025-09-23T16:42:35.892Z [1] fillBasics → done
+2025-09-23T16:42:35.892Z [1] fillBasics → 20ms
+2025-09-23T16:42:38.766Z [1] clickNextSteps → advanced 2873ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/3ae7cc59-74e8-467a-ac89-2728a9a35c15","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/3ae7cc59-74e8-467a-ac89-2728a9a35c15"}
+[77/192] Opening: https://www.dice.com/job-detail/f22d22d3-c756-4965-bcc9-9f0833fe74aa
+2025-09-23T16:42:46.526Z [1] goto → https://www.dice.com/job-detail/f22d22d3-c756-4965-bcc9-9f0833fe74aa
+2025-09-23T16:42:50.207Z [1] loaded job in 0ms
+2025-09-23T16:42:50.208Z [1] loaded job in 1ms
+2025-09-23T16:42:52.627Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:43:12.872Z [1] apply page ready in 19240ms URL=https://www.dice.com/job-detail/f22d22d3-c756-4965-bcc9-9f0833fe74aa
+2025-09-23T16:43:12.872Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:43:16.493Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:43:16.493Z [1] uploadResumeIfNeeded → 3621ms
+2025-09-23T16:43:16.507Z [1] fillBasics → done
+2025-09-23T16:43:16.507Z [1] fillBasics → 14ms
+2025-09-23T16:43:19.464Z [1] clickNextSteps → advanced 2956ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/f22d22d3-c756-4965-bcc9-9f0833fe74aa","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/f22d22d3-c756-4965-bcc9-9f0833fe74aa"}
+[78/192] Opening: https://www.dice.com/job-detail/5faf8e5a-a808-4d6a-979e-747b6832ff23
+2025-09-23T16:43:27.185Z [1] goto → https://www.dice.com/job-detail/5faf8e5a-a808-4d6a-979e-747b6832ff23
+2025-09-23T16:43:30.801Z [1] loaded job in 0ms
+2025-09-23T16:43:30.801Z [1] loaded job in 1ms
+2025-09-23T16:43:33.211Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:43:53.311Z [1] apply page ready in 19157ms URL=https://www.dice.com/job-detail/5faf8e5a-a808-4d6a-979e-747b6832ff23
+2025-09-23T16:43:53.312Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:43:56.952Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:43:56.952Z [1] uploadResumeIfNeeded → 3640ms
+2025-09-23T16:43:56.975Z [1] fillBasics → done
+2025-09-23T16:43:56.976Z [1] fillBasics → 24ms
+2025-09-23T16:43:59.873Z [1] clickNextSteps → advanced 2897ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/5faf8e5a-a808-4d6a-979e-747b6832ff23","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/5faf8e5a-a808-4d6a-979e-747b6832ff23"}
+[79/192] Opening: https://www.dice.com/job-detail/655a4d56-d0d9-42c5-a66d-64000e21b8d3
+2025-09-23T16:44:07.589Z [1] goto → https://www.dice.com/job-detail/655a4d56-d0d9-42c5-a66d-64000e21b8d3
+2025-09-23T16:44:11.291Z [1] loaded job in 0ms
+2025-09-23T16:44:11.291Z [1] loaded job in 1ms
+2025-09-23T16:44:13.707Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:44:33.810Z [1] apply page ready in 19126ms URL=https://www.dice.com/job-detail/655a4d56-d0d9-42c5-a66d-64000e21b8d3
+2025-09-23T16:44:33.810Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:44:37.439Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:44:37.439Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:44:37.466Z [1] fillBasics → done
+2025-09-23T16:44:37.466Z [1] fillBasics → 27ms
+2025-09-23T16:44:40.314Z [1] clickNextSteps → advanced 2847ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/655a4d56-d0d9-42c5-a66d-64000e21b8d3","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/655a4d56-d0d9-42c5-a66d-64000e21b8d3"}
+[80/192] Opening: https://www.dice.com/job-detail/79fdfc4f-4ccb-40aa-a3b7-e2fceea9ab43
+2025-09-23T16:44:48.197Z [1] goto → https://www.dice.com/job-detail/79fdfc4f-4ccb-40aa-a3b7-e2fceea9ab43
+2025-09-23T16:44:51.756Z [1] loaded job in 0ms
+2025-09-23T16:44:51.757Z [1] loaded job in 1ms
+2025-09-23T16:44:54.170Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:45:14.328Z [1] apply page ready in 19170ms URL=https://www.dice.com/job-detail/79fdfc4f-4ccb-40aa-a3b7-e2fceea9ab43
+2025-09-23T16:45:14.328Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:45:17.956Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:45:17.956Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:45:17.978Z [1] fillBasics → done
+2025-09-23T16:45:17.978Z [1] fillBasics → 22ms
+2025-09-23T16:45:20.996Z [1] clickNextSteps → advanced 3017ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/79fdfc4f-4ccb-40aa-a3b7-e2fceea9ab43","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/79fdfc4f-4ccb-40aa-a3b7-e2fceea9ab43"}
+[81/192] Opening: https://www.dice.com/job-detail/95d4aa00-7e6e-4140-813c-146eb3ff94f0
+2025-09-23T16:45:28.713Z [1] goto → https://www.dice.com/job-detail/95d4aa00-7e6e-4140-813c-146eb3ff94f0
+2025-09-23T16:45:32.248Z [1] loaded job in 0ms
+2025-09-23T16:45:32.249Z [1] loaded job in 1ms
+2025-09-23T16:45:34.665Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:45:54.812Z [1] apply page ready in 19137ms URL=https://www.dice.com/job-detail/95d4aa00-7e6e-4140-813c-146eb3ff94f0
+2025-09-23T16:45:54.812Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:45:58.433Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:45:58.433Z [1] uploadResumeIfNeeded → 3620ms
+2025-09-23T16:45:58.449Z [1] fillBasics → done
+2025-09-23T16:45:58.449Z [1] fillBasics → 16ms
+2025-09-23T16:46:01.405Z [1] clickNextSteps → advanced 2955ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/95d4aa00-7e6e-4140-813c-146eb3ff94f0","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/95d4aa00-7e6e-4140-813c-146eb3ff94f0"}
+[82/192] Opening: https://www.dice.com/job-detail/d375d438-09be-4812-bc33-a1eee0efdc4b
+2025-09-23T16:46:08.872Z [1] goto → https://www.dice.com/job-detail/d375d438-09be-4812-bc33-a1eee0efdc4b
+2025-09-23T16:46:12.305Z [1] loaded job in 0ms
+2025-09-23T16:46:12.305Z [1] loaded job in 1ms
+2025-09-23T16:46:14.720Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:46:34.932Z [1] apply page ready in 19233ms URL=https://www.dice.com/job-detail/d375d438-09be-4812-bc33-a1eee0efdc4b
+2025-09-23T16:46:34.932Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:46:38.561Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:46:38.561Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:46:38.576Z [1] fillBasics → done
+2025-09-23T16:46:38.576Z [1] fillBasics → 14ms
+2025-09-23T16:46:41.478Z [1] clickNextSteps → advanced 2901ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/d375d438-09be-4812-bc33-a1eee0efdc4b","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/d375d438-09be-4812-bc33-a1eee0efdc4b"}
+[83/192] Opening: https://www.dice.com/job-detail/74d91ed9-d1d3-48b4-b54d-05a879bd98b6
+2025-09-23T16:46:49.124Z [1] goto → https://www.dice.com/job-detail/74d91ed9-d1d3-48b4-b54d-05a879bd98b6
+2025-09-23T16:46:52.622Z [1] loaded job in 0ms
+2025-09-23T16:46:52.623Z [1] loaded job in 1ms
+2025-09-23T16:46:55.036Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:47:15.183Z [1] apply page ready in 19161ms URL=https://www.dice.com/job-detail/74d91ed9-d1d3-48b4-b54d-05a879bd98b6
+2025-09-23T16:47:15.183Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/74d91ed9-d1d3-48b4-b54d-05a879bd98b6","error":"locator.count: Target page, context or browser has been closed"}
+[83] apply-dice exited with 2
+[84/192] Opening: https://www.dice.com/job-detail/da853cf0-39d8-4cf8-95aa-fbd28d1965f5
+2025-09-23T16:47:16.201Z [1] goto → https://www.dice.com/job-detail/da853cf0-39d8-4cf8-95aa-fbd28d1965f5
+2025-09-23T16:47:19.994Z [1] loaded job in 0ms
+2025-09-23T16:47:19.995Z [1] loaded job in 1ms
+2025-09-23T16:47:22.411Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:47:42.503Z [1] apply page ready in 19127ms URL=https://www.dice.com/job-detail/da853cf0-39d8-4cf8-95aa-fbd28d1965f5
+2025-09-23T16:47:42.503Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:47:46.136Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:47:46.137Z [1] uploadResumeIfNeeded → 3633ms
+2025-09-23T16:47:46.164Z [1] fillBasics → done
+2025-09-23T16:47:46.165Z [1] fillBasics → 28ms
+2025-09-23T16:47:49.080Z [1] clickNextSteps → advanced 2915ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/da853cf0-39d8-4cf8-95aa-fbd28d1965f5","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/da853cf0-39d8-4cf8-95aa-fbd28d1965f5"}
+[85/192] Opening: https://www.dice.com/job-detail/ccdc9ed1-341c-4cf1-b00a-f8a326b20150
+2025-09-23T16:47:56.816Z [1] goto → https://www.dice.com/job-detail/ccdc9ed1-341c-4cf1-b00a-f8a326b20150
+2025-09-23T16:48:00.294Z [1] loaded job in 0ms
+2025-09-23T16:48:00.294Z [1] loaded job in 1ms
+2025-09-23T16:48:02.710Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:48:22.875Z [1] apply page ready in 19185ms URL=https://www.dice.com/job-detail/ccdc9ed1-341c-4cf1-b00a-f8a326b20150
+2025-09-23T16:48:22.876Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:48:26.505Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:48:26.505Z [1] uploadResumeIfNeeded → 3629ms
+2025-09-23T16:48:26.519Z [1] fillBasics → done
+2025-09-23T16:48:26.519Z [1] fillBasics → 14ms
+2025-09-23T16:48:29.367Z [1] clickNextSteps → advanced 2847ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/ccdc9ed1-341c-4cf1-b00a-f8a326b20150","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/ccdc9ed1-341c-4cf1-b00a-f8a326b20150"}
+[86/192] Opening: https://www.dice.com/job-detail/653419cb-9e45-4710-b24c-f8db811e18ff
+2025-09-23T16:48:37.297Z [1] goto → https://www.dice.com/job-detail/653419cb-9e45-4710-b24c-f8db811e18ff
+2025-09-23T16:48:40.918Z [1] loaded job in 0ms
+2025-09-23T16:48:40.918Z [1] loaded job in 1ms
+2025-09-23T16:48:43.336Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:49:03.563Z [1] apply page ready in 19243ms URL=https://www.dice.com/job-detail/653419cb-9e45-4710-b24c-f8db811e18ff
+2025-09-23T16:49:03.564Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:49:07.197Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:49:07.197Z [1] uploadResumeIfNeeded → 3633ms
+2025-09-23T16:49:07.211Z [1] fillBasics → done
+2025-09-23T16:49:07.211Z [1] fillBasics → 14ms
+2025-09-23T16:49:10.021Z [1] clickNextSteps → advanced 2810ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/653419cb-9e45-4710-b24c-f8db811e18ff","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/653419cb-9e45-4710-b24c-f8db811e18ff"}
+[87/192] Opening: https://www.dice.com/job-detail/8722f4b8-2198-4133-b3d7-72db98e84478
+2025-09-23T16:49:17.828Z [1] goto → https://www.dice.com/job-detail/8722f4b8-2198-4133-b3d7-72db98e84478
+2025-09-23T16:49:21.557Z [1] loaded job in 0ms
+2025-09-23T16:49:21.557Z [1] loaded job in 1ms
+2025-09-23T16:49:23.973Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:49:44.183Z [1] apply page ready in 19193ms URL=https://www.dice.com/job-detail/8722f4b8-2198-4133-b3d7-72db98e84478
+2025-09-23T16:49:44.183Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:49:47.821Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:49:47.821Z [1] uploadResumeIfNeeded → 3638ms
+2025-09-23T16:49:47.852Z [1] fillBasics → done
+2025-09-23T16:49:47.853Z [1] fillBasics → 31ms
+2025-09-23T16:49:50.886Z [1] clickNextSteps → advanced 3033ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/8722f4b8-2198-4133-b3d7-72db98e84478","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/8722f4b8-2198-4133-b3d7-72db98e84478"}
+[88/192] Opening: https://www.dice.com/job-detail/58be11c8-1cc6-4f57-9180-e4603438d526
+2025-09-23T16:49:58.543Z [1] goto → https://www.dice.com/job-detail/58be11c8-1cc6-4f57-9180-e4603438d526
+2025-09-23T16:50:02.104Z [1] loaded job in 0ms
+2025-09-23T16:50:02.105Z [1] loaded job in 1ms
+2025-09-23T16:50:04.518Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:50:24.731Z [1] apply page ready in 19238ms URL=https://www.dice.com/job-detail/58be11c8-1cc6-4f57-9180-e4603438d526
+2025-09-23T16:50:24.731Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:50:28.361Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:50:28.362Z [1] uploadResumeIfNeeded → 3631ms
+2025-09-23T16:50:28.380Z [1] fillBasics → done
+2025-09-23T16:50:28.381Z [1] fillBasics → 19ms
+2025-09-23T16:50:31.237Z [1] clickNextSteps → advanced 2856ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/58be11c8-1cc6-4f57-9180-e4603438d526","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/58be11c8-1cc6-4f57-9180-e4603438d526"}
+[89/192] Opening: https://www.dice.com/job-detail/dc415887-e4b0-4473-bcdd-99bdb5a8920a
+2025-09-23T16:50:49.422Z [1] goto → https://www.dice.com/job-detail/dc415887-e4b0-4473-bcdd-99bdb5a8920a
+2025-09-23T16:50:52.971Z [1] loaded job in 0ms
+2025-09-23T16:50:52.971Z [1] loaded job in 1ms
+2025-09-23T16:50:55.386Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:51:15.554Z [1] apply page ready in 19203ms URL=https://www.dice.com/job-detail/dc415887-e4b0-4473-bcdd-99bdb5a8920a
+2025-09-23T16:51:15.554Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:51:19.183Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:51:19.184Z [1] uploadResumeIfNeeded → 3630ms
+2025-09-23T16:51:19.201Z [1] fillBasics → done
+2025-09-23T16:51:19.201Z [1] fillBasics → 17ms
+2025-09-23T16:51:22.089Z [1] clickNextSteps → advanced 2888ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/dc415887-e4b0-4473-bcdd-99bdb5a8920a","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/dc415887-e4b0-4473-bcdd-99bdb5a8920a"}
+[90/192] Opening: https://www.dice.com/job-detail/00a7b893-f5bc-4024-99b4-61f40c9bafd5
+2025-09-23T16:51:29.989Z [1] goto → https://www.dice.com/job-detail/00a7b893-f5bc-4024-99b4-61f40c9bafd5
+2025-09-23T16:51:33.697Z [1] loaded job in 0ms
+2025-09-23T16:51:33.698Z [1] loaded job in 1ms
+2025-09-23T16:51:36.108Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:51:56.271Z [1] apply page ready in 19129ms URL=https://www.dice.com/job-detail/00a7b893-f5bc-4024-99b4-61f40c9bafd5
+2025-09-23T16:51:56.271Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:51:59.903Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:51:59.904Z [1] uploadResumeIfNeeded → 3632ms
+2025-09-23T16:51:59.922Z [1] fillBasics → done
+2025-09-23T16:51:59.922Z [1] fillBasics → 18ms
+2025-09-23T16:52:02.787Z [1] clickNextSteps → advanced 2865ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/00a7b893-f5bc-4024-99b4-61f40c9bafd5","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/00a7b893-f5bc-4024-99b4-61f40c9bafd5"}
+[91/192] Opening: https://www.dice.com/job-detail/5b1fb86d-fa8c-4980-851d-28ad1adf35c9
+2025-09-23T16:52:10.371Z [1] goto → https://www.dice.com/job-detail/5b1fb86d-fa8c-4980-851d-28ad1adf35c9
+2025-09-23T16:52:14.077Z [1] loaded job in 0ms
+2025-09-23T16:52:14.078Z [1] loaded job in 1ms
+2025-09-23T16:52:16.490Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:52:36.638Z [1] apply page ready in 19131ms URL=https://www.dice.com/job-detail/5b1fb86d-fa8c-4980-851d-28ad1adf35c9
+2025-09-23T16:52:36.638Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:52:40.300Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:52:40.300Z [1] uploadResumeIfNeeded → 3662ms
+2025-09-23T16:52:40.318Z [1] fillBasics → done
+2025-09-23T16:52:40.318Z [1] fillBasics → 18ms
+2025-09-23T16:52:43.187Z [1] clickNextSteps → advanced 2869ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/5b1fb86d-fa8c-4980-851d-28ad1adf35c9","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/5b1fb86d-fa8c-4980-851d-28ad1adf35c9"}
+[92/192] Opening: https://www.dice.com/job-detail/2039143c-a88c-43bb-8abc-97b489d5c561
+2025-09-23T16:52:50.839Z [1] goto → https://www.dice.com/job-detail/2039143c-a88c-43bb-8abc-97b489d5c561
+2025-09-23T16:52:54.416Z [1] loaded job in 0ms
+2025-09-23T16:52:54.416Z [1] loaded job in 1ms
+2025-09-23T16:52:56.832Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:53:16.967Z [1] apply page ready in 19132ms URL=https://www.dice.com/job-detail/2039143c-a88c-43bb-8abc-97b489d5c561
+2025-09-23T16:53:16.967Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:53:20.595Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:53:20.595Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:53:20.616Z [1] fillBasics → done
+2025-09-23T16:53:20.616Z [1] fillBasics → 21ms
+2025-09-23T16:53:23.611Z [1] clickNextSteps → advanced 2994ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/2039143c-a88c-43bb-8abc-97b489d5c561","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/2039143c-a88c-43bb-8abc-97b489d5c561"}
+[93/192] Opening: https://www.dice.com/job-detail/fa345c77-0a34-4d2b-9e86-419a72f5a0d3
+2025-09-23T16:53:31.511Z [1] goto → https://www.dice.com/job-detail/fa345c77-0a34-4d2b-9e86-419a72f5a0d3
+2025-09-23T16:53:35.166Z [1] loaded job in 0ms
+2025-09-23T16:53:35.166Z [1] loaded job in 1ms
+2025-09-23T16:53:37.585Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:53:57.724Z [1] apply page ready in 19160ms URL=https://www.dice.com/job-detail/fa345c77-0a34-4d2b-9e86-419a72f5a0d3
+2025-09-23T16:53:57.724Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:54:01.352Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:54:01.352Z [1] uploadResumeIfNeeded → 3628ms
+2025-09-23T16:54:01.377Z [1] fillBasics → done
+2025-09-23T16:54:01.378Z [1] fillBasics → 25ms
+2025-09-23T16:54:04.260Z [1] clickNextSteps → advanced 2882ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/fa345c77-0a34-4d2b-9e86-419a72f5a0d3","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/fa345c77-0a34-4d2b-9e86-419a72f5a0d3"}
+[94/192] Opening: https://www.dice.com/job-detail/ee067b01-1092-4183-8df6-9e2173f9b27e
+2025-09-23T16:54:12.385Z [1] goto → https://www.dice.com/job-detail/ee067b01-1092-4183-8df6-9e2173f9b27e
+2025-09-23T16:54:15.795Z [1] loaded job in 0ms
+2025-09-23T16:54:15.796Z [1] loaded job in 1ms
+2025-09-23T16:54:18.216Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:54:38.337Z [1] apply page ready in 19129ms URL=https://www.dice.com/job-detail/ee067b01-1092-4183-8df6-9e2173f9b27e
+2025-09-23T16:54:38.337Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:54:41.982Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:54:41.982Z [1] uploadResumeIfNeeded → 3645ms
+2025-09-23T16:54:42.002Z [1] fillBasics → done
+2025-09-23T16:54:42.002Z [1] fillBasics → 20ms
+2025-09-23T16:54:44.893Z [1] clickNextSteps → advanced 2891ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/ee067b01-1092-4183-8df6-9e2173f9b27e","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/ee067b01-1092-4183-8df6-9e2173f9b27e"}
+[95/192] Opening: https://www.dice.com/job-detail/df106420-fffa-4fa2-8127-f8a2885c094f
+2025-09-23T16:54:53.254Z [1] goto → https://www.dice.com/job-detail/df106420-fffa-4fa2-8127-f8a2885c094f
+2025-09-23T16:54:56.992Z [1] loaded job in 0ms
+2025-09-23T16:54:56.993Z [1] loaded job in 1ms
+2025-09-23T16:54:59.411Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:55:19.619Z [1] apply page ready in 19181ms URL=https://www.dice.com/job-detail/df106420-fffa-4fa2-8127-f8a2885c094f
+2025-09-23T16:55:19.620Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:55:23.245Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:55:23.245Z [1] uploadResumeIfNeeded → 3625ms
+2025-09-23T16:55:23.266Z [1] fillBasics → done
+2025-09-23T16:55:23.267Z [1] fillBasics → 22ms
+2025-09-23T16:55:26.265Z [1] clickNextSteps → advanced 2997ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/df106420-fffa-4fa2-8127-f8a2885c094f","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/df106420-fffa-4fa2-8127-f8a2885c094f"}
+[96/192] Opening: https://www.dice.com/job-detail/ca6afe53-29a8-401e-92b6-6beaf9adb481
+2025-09-23T16:55:44.663Z [1] goto → https://www.dice.com/job-detail/ca6afe53-29a8-401e-92b6-6beaf9adb481
+2025-09-23T16:55:47.968Z [1] loaded job in 0ms
+2025-09-23T16:55:47.968Z [1] loaded job in 1ms
+2025-09-23T16:55:50.386Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:56:10.570Z [1] apply page ready in 19149ms URL=https://www.dice.com/job-detail/ca6afe53-29a8-401e-92b6-6beaf9adb481
+2025-09-23T16:56:10.571Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:56:14.208Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:56:14.209Z [1] uploadResumeIfNeeded → 3638ms
+2025-09-23T16:56:14.236Z [1] fillBasics → done
+2025-09-23T16:56:14.237Z [1] fillBasics → 28ms
+2025-09-23T16:56:17.251Z [1] clickNextSteps → advanced 3013ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/ca6afe53-29a8-401e-92b6-6beaf9adb481","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/ca6afe53-29a8-401e-92b6-6beaf9adb481"}
+[97/192] Opening: https://www.dice.com/job-detail/ffe54303-0af1-4960-a397-ec781ce51d94
+2025-09-23T16:56:25.559Z [1] goto → https://www.dice.com/job-detail/ffe54303-0af1-4960-a397-ec781ce51d94
+2025-09-23T16:56:29.130Z [1] loaded job in 0ms
+2025-09-23T16:56:29.131Z [1] loaded job in 1ms
+2025-09-23T16:56:31.549Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:56:51.790Z [1] apply page ready in 19219ms URL=https://www.dice.com/job-detail/ffe54303-0af1-4960-a397-ec781ce51d94
+2025-09-23T16:56:51.790Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:56:55.417Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:56:55.417Z [1] uploadResumeIfNeeded → 3626ms
+2025-09-23T16:56:55.440Z [1] fillBasics → done
+2025-09-23T16:56:55.440Z [1] fillBasics → 23ms
+2025-09-23T16:56:58.308Z [1] clickNextSteps → advanced 2867ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/ffe54303-0af1-4960-a397-ec781ce51d94","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/ffe54303-0af1-4960-a397-ec781ce51d94"}
+[98/192] Opening: https://www.dice.com/job-detail/fd6e79a8-aec5-485f-96e4-83bcd96c2564
+2025-09-23T16:57:06.876Z [1] goto → https://www.dice.com/job-detail/fd6e79a8-aec5-485f-96e4-83bcd96c2564
+2025-09-23T16:57:10.644Z [1] loaded job in 0ms
+2025-09-23T16:57:10.644Z [1] loaded job in 1ms
+2025-09-23T16:57:13.065Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:57:33.326Z [1] apply page ready in 19220ms URL=https://www.dice.com/job-detail/fd6e79a8-aec5-485f-96e4-83bcd96c2564
+2025-09-23T16:57:33.326Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:57:36.966Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:57:36.966Z [1] uploadResumeIfNeeded → 3640ms
+2025-09-23T16:57:36.993Z [1] fillBasics → done
+2025-09-23T16:57:36.994Z [1] fillBasics → 28ms
+2025-09-23T16:57:39.881Z [1] clickNextSteps → advanced 2887ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/fd6e79a8-aec5-485f-96e4-83bcd96c2564","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/fd6e79a8-aec5-485f-96e4-83bcd96c2564"}
+[99/192] Opening: https://www.dice.com/job-detail/bf2cb45e-8a7d-425c-9b69-219bfa5353a5
+2025-09-23T16:57:48.169Z [1] goto → https://www.dice.com/job-detail/bf2cb45e-8a7d-425c-9b69-219bfa5353a5
+2025-09-23T16:57:51.941Z [1] loaded job in 0ms
+2025-09-23T16:57:51.941Z [1] loaded job in 1ms
+2025-09-23T16:57:54.374Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:58:14.812Z [1] apply page ready in 19240ms URL=https://www.dice.com/job-detail/bf2cb45e-8a7d-425c-9b69-219bfa5353a5
+2025-09-23T16:58:14.812Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:58:18.443Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:58:18.443Z [1] uploadResumeIfNeeded → 3631ms
+2025-09-23T16:58:18.470Z [1] fillBasics → done
+2025-09-23T16:58:18.471Z [1] fillBasics → 28ms
+2025-09-23T16:58:21.706Z [1] clickNextSteps → advanced 3234ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/bf2cb45e-8a7d-425c-9b69-219bfa5353a5","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/bf2cb45e-8a7d-425c-9b69-219bfa5353a5"}
+[100/192] Opening: https://www.dice.com/job-detail/e24c9317-029c-4eae-bb03-3ac018a06d0d
+2025-09-23T16:58:30.852Z [1] goto → https://www.dice.com/job-detail/e24c9317-029c-4eae-bb03-3ac018a06d0d
+2025-09-23T16:58:34.319Z [1] loaded job in 0ms
+2025-09-23T16:58:34.320Z [1] loaded job in 1ms
+2025-09-23T16:58:36.758Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:58:57.126Z [1] apply page ready in 19289ms URL=https://www.dice.com/job-detail/e24c9317-029c-4eae-bb03-3ac018a06d0d
+2025-09-23T16:58:57.127Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:59:00.754Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:59:00.754Z [1] uploadResumeIfNeeded → 3627ms
+2025-09-23T16:59:00.776Z [1] fillBasics → done
+2025-09-23T16:59:00.777Z [1] fillBasics → 23ms
+2025-09-23T16:59:03.709Z [1] clickNextSteps → advanced 2932ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/e24c9317-029c-4eae-bb03-3ac018a06d0d","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/e24c9317-029c-4eae-bb03-3ac018a06d0d"}
+[101/192] Opening: https://www.dice.com/job-detail/9028c379-6dec-433c-a348-8e4936f982bc
+2025-09-23T16:59:15.263Z [1] goto → https://www.dice.com/job-detail/9028c379-6dec-433c-a348-8e4936f982bc
+2025-09-23T16:59:18.970Z [1] loaded job in 0ms
+2025-09-23T16:59:18.972Z [1] loaded job in 1ms
+2025-09-23T16:59:21.548Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T16:59:42.303Z [1] apply page ready in 19247ms URL=https://www.dice.com/job-detail/9028c379-6dec-433c-a348-8e4936f982bc
+2025-09-23T16:59:42.304Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T16:59:45.934Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T16:59:45.935Z [1] uploadResumeIfNeeded → 3631ms
+2025-09-23T16:59:45.960Z [1] fillBasics → done
+2025-09-23T16:59:45.961Z [1] fillBasics → 26ms
+2025-09-23T16:59:48.843Z [1] clickNextSteps → advanced 2882ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/9028c379-6dec-433c-a348-8e4936f982bc","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/9028c379-6dec-433c-a348-8e4936f982bc"}
+[102/192] Opening: https://www.dice.com/job-detail/9de201a1-a05b-43e4-9a2c-720210525e2c
+2025-09-23T16:59:57.553Z [1] goto → https://www.dice.com/job-detail/9de201a1-a05b-43e4-9a2c-720210525e2c
+2025-09-23T17:00:01.257Z [1] loaded job in 0ms
+2025-09-23T17:00:01.257Z [1] loaded job in 1ms
+2025-09-23T17:00:07.657Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T17:00:27.946Z [1] apply page ready in 19200ms URL=https://www.dice.com/job-detail/9de201a1-a05b-43e4-9a2c-720210525e2c
+2025-09-23T17:00:27.947Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:00:31.594Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:00:31.594Z [1] uploadResumeIfNeeded → 3647ms
+2025-09-23T17:00:31.639Z [1] fillBasics → done
+2025-09-23T17:00:31.639Z [1] fillBasics → 45ms
+2025-09-23T17:00:34.454Z [1] clickNextSteps → advanced 2814ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/9de201a1-a05b-43e4-9a2c-720210525e2c","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/9de201a1-a05b-43e4-9a2c-720210525e2c"}
+[103/192] Opening: https://www.dice.com/job-detail/834dd854-df69-45e8-80b3-7fde0151cb7d
+2025-09-23T17:00:43.713Z [1] goto → https://www.dice.com/job-detail/834dd854-df69-45e8-80b3-7fde0151cb7d
+2025-09-23T17:00:47.638Z [1] loaded job in 0ms
+2025-09-23T17:00:47.639Z [1] loaded job in 1ms
+2025-09-23T17:00:50.129Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T17:01:11.264Z [1] apply page ready in 19272ms URL=https://www.dice.com/job-detail/834dd854-df69-45e8-80b3-7fde0151cb7d
+2025-09-23T17:01:11.264Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:01:14.912Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:01:14.913Z [1] uploadResumeIfNeeded → 3648ms
+2025-09-23T17:01:14.954Z [1] fillBasics → done
+2025-09-23T17:01:14.954Z [1] fillBasics → 41ms
+2025-09-23T17:01:17.861Z [1] clickNextSteps → advanced 2906ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/834dd854-df69-45e8-80b3-7fde0151cb7d","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/834dd854-df69-45e8-80b3-7fde0151cb7d"}
+[104/192] Opening: https://www.dice.com/job-detail/552317b6-ed4d-40c1-8cdb-e360c1f2f8e6
+2025-09-23T17:01:26.740Z [1] goto → https://www.dice.com/job-detail/552317b6-ed4d-40c1-8cdb-e360c1f2f8e6
+2025-09-23T17:01:30.966Z [1] loaded job in 4224ms
+2025-09-23T17:01:34.009Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T17:01:55.329Z [1] apply page ready in 20182ms URL=https://www.dice.com/job-detail/552317b6-ed4d-40c1-8cdb-e360c1f2f8e6
+2025-09-23T17:01:55.330Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:02:00.180Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:02:00.180Z [1] uploadResumeIfNeeded → 4850ms
+2025-09-23T17:02:00.230Z [1] fillBasics → done
+2025-09-23T17:02:00.231Z [1] fillBasics → 51ms
+2025-09-23T17:02:03.776Z [1] clickNextSteps → advanced 3542ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/552317b6-ed4d-40c1-8cdb-e360c1f2f8e6","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/552317b6-ed4d-40c1-8cdb-e360c1f2f8e6"}
+[105/192] Opening: https://www.dice.com/job-detail/eabbdfa5-89cf-4871-a64e-34580e4e354b
+2025-09-23T17:02:12.941Z [1] goto → https://www.dice.com/job-detail/eabbdfa5-89cf-4871-a64e-34580e4e354b
+2025-09-23T17:02:17.207Z [1] loaded job in 4264ms
+2025-09-23T17:02:20.264Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T17:02:41.594Z [1] apply page ready in 20246ms URL=https://www.dice.com/job-detail/eabbdfa5-89cf-4871-a64e-34580e4e354b
+2025-09-23T17:02:41.595Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:02:46.452Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:02:46.452Z [1] uploadResumeIfNeeded → 4857ms
+2025-09-23T17:02:46.494Z [1] fillBasics → done
+2025-09-23T17:02:46.494Z [1] fillBasics → 42ms
+2025-09-23T17:02:50.188Z [1] clickNextSteps → advanced 3693ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/eabbdfa5-89cf-4871-a64e-34580e4e354b","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/job-detail/eabbdfa5-89cf-4871-a64e-34580e4e354b"}
+[106/192] Opening: https://www.dice.com/job-detail/15d2ae24-5314-4cb3-a3dc-147341850db1
+2025-09-23T17:02:59.262Z [1] goto → https://www.dice.com/job-detail/15d2ae24-5314-4cb3-a3dc-147341850db1
+2025-09-23T17:03:03.583Z [1] loaded job in 4319ms
+2025-09-23T17:03:06.616Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T17:03:27.669Z [1] apply page ready in 20125ms URL=https://www.dice.com/job-detail/15d2ae24-5314-4cb3-a3dc-147341850db1
+2025-09-23T17:03:27.669Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/15d2ae24-5314-4cb3-a3dc-147341850db1","error":"locator.count: Target page, context or browser has been closed"}
+[106] apply-dice exited with 2
+[107/192] Opening: https://www.dice.com/job-detail/09caaf91-0ac4-4a0d-8b6a-d6ffab4a5c94
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=/home/sai/n8n-local/dice-profile-B --remote-debugging-pipe about:blank
+  - <launched> pid=93665
+  - [pid=93665][err] [0923/120332.514271:WARNING:chrome/app/chrome_main_linux.cc:82] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA
+  - [pid=93665][err] [93665:93665:0923/120332.563679:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/sai/n8n-local/dice-profile-B/SingletonLock: File exists (17)
+  - [pid=93665][err] [93665:93665:0923/120332.564383:ERROR:chrome/app/chrome_main_delegate.cc:505] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+  - [pid=93665] <gracefully close start>
+  - [pid=93665] <kill>
+  - [pid=93665] <will force kill>
+  - [pid=93665] <process did exit: exitCode=21, signal=null>
+  - [pid=93665] starting temporary directories cleanup
+  - [pid=93665] finished temporary directories cleanup
+  - [pid=93665] <gracefully close end>
+
+    at async launchContextWithRetry (/home/sai/n8n-local/dice-bot/scripts/apply-dice.js:40:19)
+    at async /home/sai/n8n-local/dice-bot/scripts/apply-dice.js:409:15 {
+  name: 'Error'
+}
+
+Node.js v22.15.1
+[107] apply-dice exited with 1
+[108/192] Opening: https://www.dice.com/job-detail/03c90b9f-f384-46ab-83d0-0b496463a3b2
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=/home/sai/n8n-local/dice-profile-B --remote-debugging-pipe about:blank
+  - <launched> pid=93754
+  - [pid=93754][err] [0923/120338.685014:WARNING:chrome/app/chrome_main_linux.cc:82] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA
+  - [pid=93754][err] [93754:93754:0923/120338.780325:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/sai/n8n-local/dice-profile-B/SingletonLock: File exists (17)
+  - [pid=93754][err] [93754:93754:0923/120338.782564:ERROR:chrome/app/chrome_main_delegate.cc:505] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+  - [pid=93754] <gracefully close start>
+  - [pid=93754] <kill>
+  - [pid=93754] <will force kill>
+  - [pid=93754] <process did exit: exitCode=21, signal=null>
+  - [pid=93754] starting temporary directories cleanup
+  - [pid=93754] finished temporary directories cleanup
+  - [pid=93754] <gracefully close end>
+
+    at async launchContextWithRetry (/home/sai/n8n-local/dice-bot/scripts/apply-dice.js:40:19)
+    at async /home/sai/n8n-local/dice-bot/scripts/apply-dice.js:409:15 {
+  name: 'Error'
+}
+
+Node.js v22.15.1
+[108] apply-dice exited with 1
+[109/192] Opening: https://www.dice.com/job-detail/5670d62c-057e-4611-a18c-af116b7cd72d
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=/home/sai/n8n-local/dice-profile-B --remote-debugging-pipe about:blank
+  - <launched> pid=93845
+  - [pid=93845][err] [0923/120345.290531:WARNING:chrome/app/chrome_main_linux.cc:82] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA
+  - [pid=93845][err] [93845:93845:0923/120345.391065:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/sai/n8n-local/dice-profile-B/SingletonLock: File exists (17)
+  - [pid=93845][err] [93845:93845:0923/120345.392182:ERROR:chrome/app/chrome_main_delegate.cc:505] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+  - [pid=93845] <gracefully close start>
+  - [pid=93845] <kill>
+  - [pid=93845] <will force kill>
+  - [pid=93845] <process did exit: exitCode=21, signal=null>
+  - [pid=93845] starting temporary directories cleanup
+  - [pid=93845] finished temporary directories cleanup
+  - [pid=93845] <gracefully close end>
+
+    at async launchContextWithRetry (/home/sai/n8n-local/dice-bot/scripts/apply-dice.js:40:19)
+    at async /home/sai/n8n-local/dice-bot/scripts/apply-dice.js:409:15 {
+  name: 'Error'
+}
+
+Node.js v22.15.1
+[109] apply-dice exited with 1
+[110/192] Opening: https://www.dice.com/job-detail/50751be7-64d0-4cae-b0b1-167c5f864845
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=/home/sai/n8n-local/dice-profile-B --remote-debugging-pipe about:blank
+  - <launched> pid=93928
+  - [pid=93928][err] [0923/120352.159518:WARNING:chrome/app/chrome_main_linux.cc:82] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA
+  - [pid=93928][err] [93928:93928:0923/120352.264660:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/sai/n8n-local/dice-profile-B/SingletonLock: File exists (17)
+  - [pid=93928][err] [93928:93928:0923/120352.266283:ERROR:chrome/app/chrome_main_delegate.cc:505] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+  - [pid=93928] <gracefully close start>
+  - [pid=93928] <kill>
+  - [pid=93928] <will force kill>
+  - [pid=93928] <process did exit: exitCode=21, signal=null>
+  - [pid=93928] starting temporary directories cleanup
+  - [pid=93928] finished temporary directories cleanup
+  - [pid=93928] <gracefully close end>
+
+    at async launchContextWithRetry (/home/sai/n8n-local/dice-bot/scripts/apply-dice.js:40:19)
+    at async /home/sai/n8n-local/dice-bot/scripts/apply-dice.js:409:15 {
+  name: 'Error'
+}
+
+Node.js v22.15.1
+[110] apply-dice exited with 1
+[111/192] Opening: https://www.dice.com/job-detail/233a9e70-4868-401d-a8ab-ef0d39f0b4f3
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=/home/sai/n8n-local/dice-profile-B --remote-debugging-pipe about:blank
+  - <launched> pid=94017
+  - [pid=94017][err] [0923/120359.204994:WARNING:chrome/app/chrome_main_linux.cc:82] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA
+  - [pid=94017][err] [94017:94017:0923/120359.331015:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/sai/n8n-local/dice-profile-B/SingletonLock: File exists (17)
+  - [pid=94017][err] [94017:94017:0923/120359.334103:ERROR:chrome/app/chrome_main_delegate.cc:505] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+  - [pid=94017] <gracefully close start>
+  - [pid=94017] <kill>
+  - [pid=94017] <will force kill>
+  - [pid=94017] <process did exit: exitCode=21, signal=null>
+  - [pid=94017] starting temporary directories cleanup
+  - [pid=94017] finished temporary directories cleanup
+  - [pid=94017] <gracefully close end>
+
+    at async launchContextWithRetry (/home/sai/n8n-local/dice-bot/scripts/apply-dice.js:40:19)
+    at async /home/sai/n8n-local/dice-bot/scripts/apply-dice.js:409:15 {
+  name: 'Error'
+}
+
+Node.js v22.15.1
+[111] apply-dice exited with 1
+[112/192] Opening: https://www.dice.com/job-detail/ce8c410b-a9da-458e-8da0-3d3cd2d67573
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=/home/sai/n8n-local/dice-profile-B --remote-debugging-pipe about:blank
+  - <launched> pid=94157
+  - [pid=94157][err] [0923/120406.112412:WARNING:chrome/app/chrome_main_linux.cc:82] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA
+  - [pid=94157][err] [94157:94157:0923/120406.236097:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/sai/n8n-local/dice-profile-B/SingletonLock: File exists (17)
+  - [pid=94157][err] [94157:94157:0923/120406.237470:ERROR:chrome/app/chrome_main_delegate.cc:505] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+  - [pid=94157] <gracefully close start>
+  - [pid=94157] <kill>
+  - [pid=94157] <will force kill>
+  - [pid=94157] <process did exit: exitCode=21, signal=null>
+  - [pid=94157] starting temporary directories cleanup
+  - [pid=94157] finished temporary directories cleanup
+  - [pid=94157] <gracefully close end>
+
+    at async launchContextWithRetry (/home/sai/n8n-local/dice-bot/scripts/apply-dice.js:40:19)
+    at async /home/sai/n8n-local/dice-bot/scripts/apply-dice.js:409:15 {
+  name: 'Error'
+}
+
+Node.js v22.15.1
+[112] apply-dice exited with 1
+[113/192] Opening: https://www.dice.com/job-detail/6068b122-8c4d-4479-954f-9e4015b3c898
+2025-09-23T17:04:13.032Z [1] goto → https://www.dice.com/job-detail/6068b122-8c4d-4479-954f-9e4015b3c898
+2025-09-23T17:04:17.388Z [1] loaded job in 4355ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/6068b122-8c4d-4479-954f-9e4015b3c898","error":"Apply button not found/visible on this posting."}
+[113] apply-dice exited with 2
+[114/192] Opening: https://www.dice.com/job-detail/436aff96-6117-4e5c-9447-fc2266181421
+2025-09-23T17:04:29.899Z [1] goto → https://www.dice.com/job-detail/436aff96-6117-4e5c-9447-fc2266181421
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/436aff96-6117-4e5c-9447-fc2266181421","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/436aff96-6117-4e5c-9447-fc2266181421\", waiting until \"domcontentloaded\"\n"}
+[114] apply-dice exited with 2
+[115/192] Opening: https://www.dice.com/job-detail/be7e0691-3b72-4d95-8086-01d940d73645
+2025-09-23T17:04:31.408Z [1] goto → https://www.dice.com/job-detail/be7e0691-3b72-4d95-8086-01d940d73645
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/be7e0691-3b72-4d95-8086-01d940d73645","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/be7e0691-3b72-4d95-8086-01d940d73645\", waiting until \"domcontentloaded\"\n"}
+[115] apply-dice exited with 2
+[116/192] Opening: https://www.dice.com/job-detail/fb44bc81-00cc-4092-bf5f-2e949a145b19
+2025-09-23T17:04:32.846Z [1] goto → https://www.dice.com/job-detail/fb44bc81-00cc-4092-bf5f-2e949a145b19
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/fb44bc81-00cc-4092-bf5f-2e949a145b19","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/fb44bc81-00cc-4092-bf5f-2e949a145b19\", waiting until \"domcontentloaded\"\n"}
+[116] apply-dice exited with 2
+[117/192] Opening: https://www.dice.com/job-detail/e153ef02-61ab-4840-8557-96016f624803
+2025-09-23T17:04:34.291Z [1] goto → https://www.dice.com/job-detail/e153ef02-61ab-4840-8557-96016f624803
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/e153ef02-61ab-4840-8557-96016f624803","error":"page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.dice.com/job-detail/e153ef02-61ab-4840-8557-96016f624803\", waiting until \"domcontentloaded\"\n"}
+[117] apply-dice exited with 2
+[118/192] Opening: https://www.dice.com/job-detail/1ae01cde-df7d-4a9f-9476-e9d6284d3974
+2025-09-23T17:04:36.238Z [1] goto → https://www.dice.com/job-detail/1ae01cde-df7d-4a9f-9476-e9d6284d3974
+2025-09-23T17:04:40.696Z [1] loaded job in 4456ms
+2025-09-23T17:04:43.715Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:04:45.372Z [1] apply page ready in 718ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjkzZDY1MDc0LThmOGMtNGE3Ny1hZWQ4LTI2NzhjNzczMjA5MiIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjFhZTAxY2RlLWRmN2QtNGE5Zi05NDc2LWU5ZDYyODRkMzk3NCIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvMWFlMDFjZGUtZGY3ZC00YTlmLTk0NzYtZTlkNjI4NGQzOTc0Iiwiam9iVGl0bGUiOiJTb2Z0d2FyZSBFbmdpbmVlciAoSmF2YSBGdWxsLVN0YWNrKSIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:04:45.372Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:04:50.224Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:04:50.224Z [1] uploadResumeIfNeeded → 4851ms
+2025-09-23T17:04:50.270Z [1] fillBasics → done
+2025-09-23T17:04:50.270Z [1] fillBasics → 46ms
+2025-09-23T17:04:53.895Z [1] clickNextSteps → advanced 3623ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/1ae01cde-df7d-4a9f-9476-e9d6284d3974","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[119/192] Opening: https://www.dice.com/job-detail/993a7bbb-6755-4a21-ae03-224139be6a5d
+2025-09-23T17:04:59.203Z [1] goto → https://www.dice.com/job-detail/993a7bbb-6755-4a21-ae03-224139be6a5d
+2025-09-23T17:05:03.378Z [1] loaded job in 4174ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/993a7bbb-6755-4a21-ae03-224139be6a5d","error":"Apply button not found/visible on this posting."}
+[119] apply-dice exited with 2
+[120/192] Opening: https://www.dice.com/job-detail/6d32478a-b80b-460a-81bd-df30081bdb2e
+2025-09-23T17:05:17.193Z [1] goto → https://www.dice.com/job-detail/6d32478a-b80b-460a-81bd-df30081bdb2e
+2025-09-23T17:05:22.178Z [1] loaded job in 4983ms
+2025-09-23T17:05:25.231Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:05:27.489Z [1] apply page ready in 1230ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjUzYWZkODhiLWYzNzctNGEzYi1iODhlLThlNWQ1MjNjNTEyMyIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjZkMzI0NzhhLWI4MGItNDYwYS04MWJkLWRmMzAwODFiZGIyZSIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvNmQzMjQ3OGEtYjgwYi00NjBhLTgxYmQtZGYzMDA4MWJkYjJlIiwiam9iVGl0bGUiOiJGdWxsIFN0YWNrIEphdmEgU29sdXRpb24gQXJjaGl0ZWN0Iiwic2VhcmNoTGluayI6IiJ9
+2025-09-23T17:05:27.489Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:05:32.325Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:05:32.325Z [1] uploadResumeIfNeeded → 4836ms
+2025-09-23T17:05:32.342Z [1] fillBasics → done
+2025-09-23T17:05:32.343Z [1] fillBasics → 18ms
+2025-09-23T17:05:36.134Z [1] clickNextSteps → advanced 3791ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/6d32478a-b80b-460a-81bd-df30081bdb2e","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[121/192] Opening: https://www.dice.com/job-detail/5bc7a0a7-402c-48cb-b5da-01d58e854449
+2025-09-23T17:05:41.265Z [1] goto → https://www.dice.com/job-detail/5bc7a0a7-402c-48cb-b5da-01d58e854449
+2025-09-23T17:05:46.354Z [1] loaded job in 5088ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/5bc7a0a7-402c-48cb-b5da-01d58e854449","error":"Apply button not found/visible on this posting."}
+[121] apply-dice exited with 2
+[122/192] Opening: https://www.dice.com/job-detail/08981e35-b957-4ba2-8119-46943b45fa35
+2025-09-23T17:05:59.048Z [1] goto → https://www.dice.com/job-detail/08981e35-b957-4ba2-8119-46943b45fa35
+2025-09-23T17:06:03.645Z [1] loaded job in 4595ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/08981e35-b957-4ba2-8119-46943b45fa35","error":"Apply button not found/visible on this posting."}
+[122] apply-dice exited with 2
+[123/192] Opening: https://www.dice.com/job-detail/3df44d38-f16d-49b6-86be-fd2f2ada54e8
+2025-09-23T17:06:16.772Z [1] goto → https://www.dice.com/job-detail/3df44d38-f16d-49b6-86be-fd2f2ada54e8
+2025-09-23T17:06:21.026Z [1] loaded job in 4252ms
+2025-09-23T17:06:24.053Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:06:25.850Z [1] apply page ready in 832ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjAzZmY5NjI5LTMwMzctNDgyNy1hM2Q5LTlkNTdjYzRmZmNjZiIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjNkZjQ0ZDM4LWYxNmQtNDliNi04NmJlLWZkMmYyYWRhNTRlOCIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvM2RmNDRkMzgtZjE2ZC00OWI2LTg2YmUtZmQyZjJhZGE1NGU4Iiwiam9iVGl0bGUiOiJGdWxsLVN0YWNrIC5ORVQgJmFtcDsgQW5ndWxhciBEZXZlbG9wZXIiLCJzZWFyY2hMaW5rIjoiIn0=
+2025-09-23T17:06:25.851Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:06:30.701Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:06:30.702Z [1] uploadResumeIfNeeded → 4851ms
+2025-09-23T17:06:30.731Z [1] fillBasics → done
+2025-09-23T17:06:30.731Z [1] fillBasics → 29ms
+2025-09-23T17:06:34.211Z [1] clickNextSteps → advanced 3479ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/3df44d38-f16d-49b6-86be-fd2f2ada54e8","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[124/192] Opening: https://www.dice.com/job-detail/60eb838d-cbac-4383-805e-9ab85f9f2ea0
+2025-09-23T17:06:39.384Z [1] goto → https://www.dice.com/job-detail/60eb838d-cbac-4383-805e-9ab85f9f2ea0
+2025-09-23T17:06:43.522Z [1] loaded job in 4135ms
+2025-09-23T17:06:46.549Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:06:48.466Z [1] apply page ready in 927ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjRiYzdjNTkzLTFlMDUtNGI4NS1hNzA5LTBhN2ZmM2RiMjQyYyIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjYwZWI4MzhkLWNiYWMtNDM4My04MDVlLTlhYjg1ZjlmMmVhMCIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvNjBlYjgzOGQtY2JhYy00MzgzLTgwNWUtOWFiODVmOWYyZWEwIiwiam9iVGl0bGUiOiJMZWFkIEZ1bGwgU3RhY2sgRGV2ZWxvcGVyIiwic2VhcmNoTGluayI6IiJ9
+2025-09-23T17:06:48.466Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:06:53.306Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:06:53.307Z [1] uploadResumeIfNeeded → 4840ms
+2025-09-23T17:06:53.344Z [1] fillBasics → done
+2025-09-23T17:06:53.344Z [1] fillBasics → 37ms
+2025-09-23T17:06:56.833Z [1] clickNextSteps → advanced 3488ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/60eb838d-cbac-4383-805e-9ab85f9f2ea0","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[125/192] Opening: https://www.dice.com/job-detail/c47ef67d-0d55-440a-adb8-da9dacc50730
+2025-09-23T17:07:01.929Z [1] goto → https://www.dice.com/job-detail/c47ef67d-0d55-440a-adb8-da9dacc50730
+2025-09-23T17:07:06.189Z [1] loaded job in 4259ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/c47ef67d-0d55-440a-adb8-da9dacc50730","error":"Apply button not found/visible on this posting."}
+[125] apply-dice exited with 2
+[126/192] Opening: https://www.dice.com/job-detail/22683895-edda-44d2-b0ba-5827ea779197
+2025-09-23T17:07:18.907Z [1] goto → https://www.dice.com/job-detail/22683895-edda-44d2-b0ba-5827ea779197
+2025-09-23T17:07:23.076Z [1] loaded job in 4166ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/22683895-edda-44d2-b0ba-5827ea779197","error":"Apply button not found/visible on this posting."}
+[126] apply-dice exited with 2
+[127/192] Opening: https://www.dice.com/job-detail/08d05b50-75b8-406d-9caf-93cdcd01691f
+2025-09-23T17:07:35.833Z [1] goto → https://www.dice.com/job-detail/08d05b50-75b8-406d-9caf-93cdcd01691f
+2025-09-23T17:07:40.012Z [1] loaded job in 4178ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/08d05b50-75b8-406d-9caf-93cdcd01691f","error":"Apply button not found/visible on this posting."}
+[127] apply-dice exited with 2
+[128/192] Opening: https://www.dice.com/job-detail/75c2f470-a39c-4e2a-994b-9fff87d4f86b
+2025-09-23T17:07:52.588Z [1] goto → https://www.dice.com/job-detail/75c2f470-a39c-4e2a-994b-9fff87d4f86b
+2025-09-23T17:07:56.735Z [1] loaded job in 4146ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/75c2f470-a39c-4e2a-994b-9fff87d4f86b","error":"Apply button not found/visible on this posting."}
+[128] apply-dice exited with 2
+[129/192] Opening: https://www.dice.com/job-detail/a6309b52-bc74-4bb5-a09a-cc623cbcd8b3
+2025-09-23T17:08:10.184Z [1] goto → https://www.dice.com/job-detail/a6309b52-bc74-4bb5-a09a-cc623cbcd8b3
+2025-09-23T17:08:14.454Z [1] loaded job in 4269ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/a6309b52-bc74-4bb5-a09a-cc623cbcd8b3","error":"Apply button not found/visible on this posting."}
+[129] apply-dice exited with 2
+[130/192] Opening: https://www.dice.com/job-detail/cfc1a99d-00d2-4466-bd7a-a17b835d1bc6
+2025-09-23T17:08:27.708Z [1] goto → https://www.dice.com/job-detail/cfc1a99d-00d2-4466-bd7a-a17b835d1bc6
+2025-09-23T17:08:32.113Z [1] loaded job in 4404ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/cfc1a99d-00d2-4466-bd7a-a17b835d1bc6","error":"Apply button not found/visible on this posting."}
+[130] apply-dice exited with 2
+[131/192] Opening: https://www.dice.com/job-detail/12271287-575c-4b3d-855a-784881b944da
+2025-09-23T17:08:45.510Z [1] goto → https://www.dice.com/job-detail/12271287-575c-4b3d-855a-784881b944da
+2025-09-23T17:08:49.810Z [1] loaded job in 4299ms
+2025-09-23T17:08:52.842Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:08:54.314Z [1] apply page ready in 499ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6ImM3YWZjYjdkLWFlMDQtNDU4YS1hNGMzLWRjYWRmODg3M2JlYiIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjEyMjcxMjg3LTU3NWMtNGIzZC04NTVhLTc4NDg4MWI5NDRkYSIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvMTIyNzEyODctNTc1Yy00YjNkLTg1NWEtNzg0ODgxYjk0NGRhIiwiam9iVGl0bGUiOiJQcmluY2lwYWwgR2VuIEFJIFNjaWVudGlzdCAtIElucGVyc29uIEludGVydmlldyByZXF1aXJlZCIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:08:54.315Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:08:59.176Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:08:59.176Z [1] uploadResumeIfNeeded → 4861ms
+2025-09-23T17:08:59.198Z [1] fillBasics → done
+2025-09-23T17:08:59.199Z [1] fillBasics → 23ms
+2025-09-23T17:09:02.753Z [1] clickNextSteps → advanced 3554ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/12271287-575c-4b3d-855a-784881b944da","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[132/192] Opening: https://www.dice.com/job-detail/c8e1a3e6-66e3-4168-abc1-88d021ef4eaf
+2025-09-23T17:09:08.409Z [1] goto → https://www.dice.com/job-detail/c8e1a3e6-66e3-4168-abc1-88d021ef4eaf
+2025-09-23T17:09:12.891Z [1] loaded job in 4481ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/c8e1a3e6-66e3-4168-abc1-88d021ef4eaf","error":"Apply button not found/visible on this posting."}
+[132] apply-dice exited with 2
+[133/192] Opening: https://www.dice.com/job-detail/b1c949d2-ad01-49c9-8597-77b16dd77afd
+2025-09-23T17:09:26.756Z [1] goto → https://www.dice.com/job-detail/b1c949d2-ad01-49c9-8597-77b16dd77afd
+2025-09-23T17:09:30.926Z [1] loaded job in 4168ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/b1c949d2-ad01-49c9-8597-77b16dd77afd","error":"Apply button not found/visible on this posting."}
+[133] apply-dice exited with 2
+[134/192] Opening: https://www.dice.com/job-detail/a0c7b6d9-fb79-4ef6-9bb9-bf7bf9eb9af1
+2025-09-23T17:09:42.679Z [1] goto → https://www.dice.com/job-detail/a0c7b6d9-fb79-4ef6-9bb9-bf7bf9eb9af1
+2025-09-23T17:09:46.709Z [1] loaded job in 4029ms
+2025-09-23T17:09:49.771Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:09:51.627Z [1] apply page ready in 766ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjQ3MjlhMmRiLTQ1MzctNGU3Ny1iZjk5LWE5YTM2MmJhYzkxMiIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6ImEwYzdiNmQ5LWZiNzktNGVmNi05YmI5LWJmN2JmOWViOWFmMSIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvYTBjN2I2ZDktZmI3OS00ZWY2LTliYjktYmY3YmY5ZWI5YWYxIiwiam9iVGl0bGUiOiJKYXZhIEZ1bGwgU3RhY2sgRW5naW5lZXIiLCJzZWFyY2hMaW5rIjoiIn0=
+2025-09-23T17:09:51.627Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:09:56.478Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:09:56.478Z [1] uploadResumeIfNeeded → 4851ms
+2025-09-23T17:09:56.504Z [1] fillBasics → done
+2025-09-23T17:09:56.504Z [1] fillBasics → 26ms
+2025-09-23T17:10:00.004Z [1] clickNextSteps → advanced 3500ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/a0c7b6d9-fb79-4ef6-9bb9-bf7bf9eb9af1","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[135/192] Opening: https://www.dice.com/job-detail/a5f9aa93-ce4e-4ae5-8e3a-eab6a4f00583
+2025-09-23T17:10:05.825Z [1] goto → https://www.dice.com/job-detail/a5f9aa93-ce4e-4ae5-8e3a-eab6a4f00583
+2025-09-23T17:10:10.398Z [1] loaded job in 4571ms
+2025-09-23T17:10:13.419Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:10:15.341Z [1] apply page ready in 921ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjMxN2I3OTIzLWQ0ZDAtNDgzZC1iMDY3LWZhNjAyY2ViZDk0MCIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6ImE1ZjlhYTkzLWNlNGUtNGFlNS04ZTNhLWVhYjZhNGYwMDU4MyIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvYTVmOWFhOTMtY2U0ZS00YWU1LThlM2EtZWFiNmE0ZjAwNTgzIiwiam9iVGl0bGUiOiJGdWxsU3RhY2sgRW5naW5lZXIiLCJzZWFyY2hMaW5rIjoiIn0=
+2025-09-23T17:10:15.341Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:10:20.176Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:10:20.176Z [1] uploadResumeIfNeeded → 4835ms
+2025-09-23T17:10:20.197Z [1] fillBasics → done
+2025-09-23T17:10:20.197Z [1] fillBasics → 21ms
+2025-09-23T17:10:23.769Z [1] clickNextSteps → advanced 3571ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/a5f9aa93-ce4e-4ae5-8e3a-eab6a4f00583","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[136/192] Opening: https://www.dice.com/job-detail/873cb614-2007-4867-b85f-eef675adebad
+2025-09-23T17:10:28.719Z [1] goto → https://www.dice.com/job-detail/873cb614-2007-4867-b85f-eef675adebad
+2025-09-23T17:10:33.133Z [1] loaded job in 4413ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/873cb614-2007-4867-b85f-eef675adebad","error":"Apply button not found/visible on this posting."}
+[136] apply-dice exited with 2
+[137/192] Opening: https://www.dice.com/job-detail/53fd5b6a-5f39-4a3b-9f59-dacf0f7f68ae
+2025-09-23T17:10:45.866Z [1] goto → https://www.dice.com/job-detail/53fd5b6a-5f39-4a3b-9f59-dacf0f7f68ae
+2025-09-23T17:10:50.015Z [1] loaded job in 4148ms
+2025-09-23T17:10:53.043Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:10:54.865Z [1] apply page ready in 863ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjgyZDlkZjlmLTlkMGYtNGExMC1iZGY3LTY3ZWFmYjljYWI1MSIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjUzZmQ1YjZhLTVmMzktNGEzYi05ZjU5LWRhY2YwZjdmNjhhZSIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvNTNmZDViNmEtNWYzOS00YTNiLTlmNTktZGFjZjBmN2Y2OGFlIiwiam9iVGl0bGUiOiJKYXZhIEZTRSBkZXZlbG9wZXIgd2l0aCBTcGFyayBTdHJlYW1pbmciLCJzZWFyY2hMaW5rIjoiIn0=
+2025-09-23T17:10:54.865Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:10:59.718Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:10:59.718Z [1] uploadResumeIfNeeded → 4852ms
+2025-09-23T17:10:59.739Z [1] fillBasics → done
+2025-09-23T17:10:59.739Z [1] fillBasics → 20ms
+2025-09-23T17:11:03.164Z [1] clickNextSteps → advanced 3425ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/53fd5b6a-5f39-4a3b-9f59-dacf0f7f68ae","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[138/192] Opening: https://www.dice.com/job-detail/9d2f35ef-c3bf-4b02-b72f-49df4f5e42cc
+2025-09-23T17:11:08.501Z [1] goto → https://www.dice.com/job-detail/9d2f35ef-c3bf-4b02-b72f-49df4f5e42cc
+2025-09-23T17:11:12.712Z [1] loaded job in 4210ms
+2025-09-23T17:11:15.741Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:11:17.733Z [1] apply page ready in 992ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6ImE5Mzk1OTJlLTU0ZGUtNGNhOC04NGE3LTUwZDY3ODExODE4ZCIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjlkMmYzNWVmLWMzYmYtNGIwMi1iNzJmLTQ5ZGY0ZjVlNDJjYyIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvOWQyZjM1ZWYtYzNiZi00YjAyLWI3MmYtNDlkZjRmNWU0MmNjIiwiam9iVGl0bGUiOiJTci4gRnJvbnRlbmQgRW5naW5lZXItSW50ZXJhY3RpdmUgQUkgVmlzdWFsaXphdGlvbiIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:11:17.734Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:11:22.584Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:11:22.584Z [1] uploadResumeIfNeeded → 4850ms
+2025-09-23T17:11:22.613Z [1] fillBasics → done
+2025-09-23T17:11:22.613Z [1] fillBasics → 29ms
+2025-09-23T17:11:26.023Z [1] clickNextSteps → advanced 3409ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/9d2f35ef-c3bf-4b02-b72f-49df4f5e42cc","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[139/192] Opening: https://www.dice.com/job-detail/517c650c-3483-424c-896b-6693431e1272
+2025-09-23T17:11:31.161Z [1] goto → https://www.dice.com/job-detail/517c650c-3483-424c-896b-6693431e1272
+2025-09-23T17:11:35.456Z [1] loaded job in 4293ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/517c650c-3483-424c-896b-6693431e1272","error":"Apply button not found/visible on this posting."}
+[139] apply-dice exited with 2
+[140/192] Opening: https://www.dice.com/job-detail/51ae2923-45d2-4b32-be11-79e39de794eb
+2025-09-23T17:11:48.103Z [1] goto → https://www.dice.com/job-detail/51ae2923-45d2-4b32-be11-79e39de794eb
+2025-09-23T17:11:52.602Z [1] loaded job in 4496ms
+2025-09-23T17:11:56.189Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T17:12:00.638Z [1] apply page ready in 2936ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjYyMWUzOWM2LTM5MWItNDdmMS1hZDJiLWRiOGE3MzU5MDI5ZiIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjUxYWUyOTIzLTQ1ZDItNGIzMi1iZTExLTc5ZTM5ZGU3OTRlYiIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvNTFhZTI5MjMtNDVkMi00YjMyLWJlMTEtNzllMzlkZTc5NGViIiwiam9iVGl0bGUiOiJBbmRyb2lkIERldmVsb3BlciIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:12:00.638Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:12:05.486Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:12:05.486Z [1] uploadResumeIfNeeded → 4847ms
+2025-09-23T17:12:05.507Z [1] fillBasics → done
+2025-09-23T17:12:05.507Z [1] fillBasics → 21ms
+2025-09-23T17:12:08.971Z [1] clickNextSteps → advanced 3463ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/51ae2923-45d2-4b32-be11-79e39de794eb","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[141/192] Opening: https://www.dice.com/job-detail/5d7778e1-c32d-475e-b156-9f0909d556be
+2025-09-23T17:12:13.965Z [1] goto → https://www.dice.com/job-detail/5d7778e1-c32d-475e-b156-9f0909d556be
+2025-09-23T17:12:18.365Z [1] loaded job in 4399ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/5d7778e1-c32d-475e-b156-9f0909d556be","error":"Apply button not found/visible on this posting."}
+[141] apply-dice exited with 2
+[142/192] Opening: https://www.dice.com/job-detail/c70431c2-28b1-4e9e-a89e-d6698d67f042
+2025-09-23T17:12:31.409Z [1] goto → https://www.dice.com/job-detail/c70431c2-28b1-4e9e-a89e-d6698d67f042
+2025-09-23T17:12:35.677Z [1] loaded job in 4265ms
+2025-09-23T17:12:38.704Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:12:40.851Z [1] apply page ready in 1179ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6ImE3YTQxNGMzLWE2MjQtNGE0MS05MDc5LTFjZGE1M2FjYzkxNiIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6ImM3MDQzMWMyLTI4YjEtNGU5ZS1hODllLWQ2Njk4ZDY3ZjA0MiIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvYzcwNDMxYzItMjhiMS00ZTllLWE4OWUtZDY2OThkNjdmMDQyIiwiam9iVGl0bGUiOiJQeXRob24gQmFja2VuZCBFbmdpbmVlciIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:12:40.852Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:12:45.683Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:12:45.683Z [1] uploadResumeIfNeeded → 4831ms
+2025-09-23T17:12:45.702Z [1] fillBasics → done
+2025-09-23T17:12:45.702Z [1] fillBasics → 19ms
+2025-09-23T17:12:49.222Z [1] clickNextSteps → advanced 3519ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/c70431c2-28b1-4e9e-a89e-d6698d67f042","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[143/192] Opening: https://www.dice.com/job-detail/e7ad16f4-0a1d-46b4-84d7-743c4614ed63
+2025-09-23T17:12:54.266Z [1] goto → https://www.dice.com/job-detail/e7ad16f4-0a1d-46b4-84d7-743c4614ed63
+2025-09-23T17:12:58.524Z [1] loaded job in 4257ms
+2025-09-23T17:13:01.550Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:13:03.585Z [1] apply page ready in 1040ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjIwN2MwOTFjLWEyN2UtNDlmNC05NDlhLTY3NTM1NjBiZjlhMCIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6ImU3YWQxNmY0LTBhMWQtNDZiNC04NGQ3LTc0M2M0NjE0ZWQ2MyIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvZTdhZDE2ZjQtMGExZC00NmI0LTg0ZDctNzQzYzQ2MTRlZDYzIiwiam9iVGl0bGUiOiJTZW5pb3IgSmF2YSBCYWNrZW5kIERldmVsb3BlcnMgbG9jYWxzIHRvIEJheSBBcmVhLCBDQSBXMiByb2xlIiwic2VhcmNoTGluayI6IiJ9
+2025-09-23T17:13:03.585Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:13:08.434Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:13:08.435Z [1] uploadResumeIfNeeded → 4850ms
+2025-09-23T17:13:08.457Z [1] fillBasics → done
+2025-09-23T17:13:08.457Z [1] fillBasics → 22ms
+2025-09-23T17:13:11.931Z [1] clickNextSteps → advanced 3473ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/e7ad16f4-0a1d-46b4-84d7-743c4614ed63","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[144/192] Opening: https://www.dice.com/job-detail/4f714efa-8d0c-4aa9-86a9-3021c9db9e5a
+2025-09-23T17:13:17.067Z [1] goto → https://www.dice.com/job-detail/4f714efa-8d0c-4aa9-86a9-3021c9db9e5a
+2025-09-23T17:13:21.337Z [1] loaded job in 4269ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/4f714efa-8d0c-4aa9-86a9-3021c9db9e5a","error":"Apply button not found/visible on this posting."}
+[144] apply-dice exited with 2
+[145/192] Opening: https://www.dice.com/job-detail/45e5ae71-7edc-4b7c-8aba-cd362078cc69
+2025-09-23T17:13:33.974Z [1] goto → https://www.dice.com/job-detail/45e5ae71-7edc-4b7c-8aba-cd362078cc69
+2025-09-23T17:13:38.784Z [1] loaded job in 4809ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/45e5ae71-7edc-4b7c-8aba-cd362078cc69","error":"Apply button not found/visible on this posting."}
+[145] apply-dice exited with 2
+[146/192] Opening: https://www.dice.com/job-detail/b7b3bbb8-e8d0-42fe-b3b5-7cd956f519ec
+2025-09-23T17:13:51.684Z [1] goto → https://www.dice.com/job-detail/b7b3bbb8-e8d0-42fe-b3b5-7cd956f519ec
+2025-09-23T17:13:56.024Z [1] loaded job in 4339ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/b7b3bbb8-e8d0-42fe-b3b5-7cd956f519ec","error":"Apply button not found/visible on this posting."}
+[146] apply-dice exited with 2
+[147/192] Opening: https://www.dice.com/job-detail/c200f78f-7052-4830-8327-d265b2d9bdcf
+2025-09-23T17:14:09.006Z [1] goto → https://www.dice.com/job-detail/c200f78f-7052-4830-8327-d265b2d9bdcf
+2025-09-23T17:14:13.325Z [1] loaded job in 4318ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/c200f78f-7052-4830-8327-d265b2d9bdcf","error":"Apply button not found/visible on this posting."}
+[147] apply-dice exited with 2
+[148/192] Opening: https://www.dice.com/job-detail/211732b9-2602-44cf-991d-a9ca45ed178c
+2025-09-23T17:14:26.742Z [1] goto → https://www.dice.com/job-detail/211732b9-2602-44cf-991d-a9ca45ed178c
+2025-09-23T17:14:31.028Z [1] loaded job in 4285ms
+2025-09-23T17:14:34.061Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:14:36.344Z [1] apply page ready in 1237ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6ImM1YmFhZWY4LTY4MTItNGI0Zi1hZGVjLWUyYjY5OWQwM2E2YiIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjIxMTczMmI5LTI2MDItNDRjZi05OTFkLWE5Y2E0NWVkMTc4YyIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvMjExNzMyYjktMjYwMi00NGNmLTk5MWQtYTljYTQ1ZWQxNzhjIiwiam9iVGl0bGUiOiIuTmV0IERldmVsb3BlciAoQmFja2VuZCkiLCJzZWFyY2hMaW5rIjoiIn0=
+2025-09-23T17:14:36.345Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:14:41.198Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:14:41.198Z [1] uploadResumeIfNeeded → 4853ms
+2025-09-23T17:14:41.226Z [1] fillBasics → done
+2025-09-23T17:14:41.226Z [1] fillBasics → 28ms
+2025-09-23T17:14:44.751Z [1] clickNextSteps → advanced 3525ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/211732b9-2602-44cf-991d-a9ca45ed178c","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[149/192] Opening: https://www.dice.com/job-detail/cf016c58-fa67-4f3e-a8f5-ea9752d9ffd8
+2025-09-23T17:14:50.174Z [1] goto → https://www.dice.com/job-detail/cf016c58-fa67-4f3e-a8f5-ea9752d9ffd8
+2025-09-23T17:14:54.552Z [1] loaded job in 4376ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/cf016c58-fa67-4f3e-a8f5-ea9752d9ffd8","error":"Apply button not found/visible on this posting."}
+[149] apply-dice exited with 2
+[150/192] Opening: https://www.dice.com/job-detail/cd53798b-72d6-4248-88b8-cb8349860229
+2025-09-23T17:15:07.591Z [1] goto → https://www.dice.com/job-detail/cd53798b-72d6-4248-88b8-cb8349860229
+2025-09-23T17:15:12.369Z [1] loaded job in 4776ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/cd53798b-72d6-4248-88b8-cb8349860229","error":"Apply button not found/visible on this posting."}
+[150] apply-dice exited with 2
+[151/192] Opening: https://www.dice.com/job-detail/98311956-d9be-4891-87fc-4acbc0052faf
+2025-09-23T17:15:26.435Z [1] goto → https://www.dice.com/job-detail/98311956-d9be-4891-87fc-4acbc0052faf
+2025-09-23T17:15:31.046Z [1] loaded job in 4609ms
+2025-09-23T17:15:34.107Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:15:36.134Z [1] apply page ready in 968ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6ImFjOTdmMWIyLWE4NmEtNDdkYS1iZmE4LTMyZDIwMjA3ZjZmNyIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6Ijk4MzExOTU2LWQ5YmUtNDg5MS04N2ZjLTRhY2JjMDA1MmZhZiIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvOTgzMTE5NTYtZDliZS00ODkxLTg3ZmMtNGFjYmMwMDUyZmFmIiwiam9iVGl0bGUiOiJKYXZhIEJhY2sgRW5kIERldmVsb3BlciBXaXRoIEFuZ3VsYXIgLSBXMiBhbmQgTG9jYWxzIE9ubHkiLCJzZWFyY2hMaW5rIjoiIn0=
+2025-09-23T17:15:36.134Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:15:40.976Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:15:40.977Z [1] uploadResumeIfNeeded → 4842ms
+2025-09-23T17:15:41.009Z [1] fillBasics → done
+2025-09-23T17:15:41.010Z [1] fillBasics → 33ms
+2025-09-23T17:15:44.489Z [1] clickNextSteps → advanced 3478ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/98311956-d9be-4891-87fc-4acbc0052faf","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[152/192] Opening: https://www.dice.com/job-detail/97f0c4ba-3661-4955-9379-45bcc5dcf327
+2025-09-23T17:15:49.909Z [1] goto → https://www.dice.com/job-detail/97f0c4ba-3661-4955-9379-45bcc5dcf327
+2025-09-23T17:15:54.051Z [1] loaded job in 4140ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/97f0c4ba-3661-4955-9379-45bcc5dcf327","error":"Apply button not found/visible on this posting."}
+[152] apply-dice exited with 2
+[153/192] Opening: https://www.dice.com/job-detail/318d59dc-9f8b-42f7-8d88-d25edafac4cc
+2025-09-23T17:16:06.914Z [1] goto → https://www.dice.com/job-detail/318d59dc-9f8b-42f7-8d88-d25edafac4cc
+2025-09-23T17:16:11.292Z [1] loaded job in 4375ms
+2025-09-23T17:16:14.332Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:16:16.844Z [1] apply page ready in 1469ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6Ijk0OTcxYTk2LTE5MWMtNDJjMC1hODI4LWVkNTBjMDQ4Yjk2MSIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjMxOGQ1OWRjLTlmOGItNDJmNy04ZDg4LWQyNWVkYWZhYzRjYyIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvMzE4ZDU5ZGMtOWY4Yi00MmY3LThkODgtZDI1ZWRhZmFjNGNjIiwiam9iVGl0bGUiOiJTZW5pb3IgSmF2YSBCYWNrZW5kIGRldmVsb3BlciIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:16:16.845Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:16:21.682Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:16:21.682Z [1] uploadResumeIfNeeded → 4837ms
+2025-09-23T17:16:21.700Z [1] fillBasics → done
+2025-09-23T17:16:21.700Z [1] fillBasics → 18ms
+2025-09-23T17:16:25.520Z [1] clickNextSteps → advanced 3819ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/318d59dc-9f8b-42f7-8d88-d25edafac4cc","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[154/192] Opening: https://www.dice.com/job-detail/c915df18-bc0b-4272-a745-89ff579528b8
+2025-09-23T17:16:31.434Z [1] goto → https://www.dice.com/job-detail/c915df18-bc0b-4272-a745-89ff579528b8
+2025-09-23T17:16:35.820Z [1] loaded job in 4382ms
+2025-09-23T17:16:38.883Z [1] clickApplyNow → clicking button:has-text("Apply Now")
+2025-09-23T17:16:42.075Z [1] apply page ready in 2158ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjZkNDhjNzhiLWY5NWUtNDYyNS1hYzNkLTI3ODgwNWVjYjk3MyIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6ImM5MTVkZjE4LWJjMGItNDI3Mi1hNzQ1LTg5ZmY1Nzk1MjhiOCIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvYzkxNWRmMTgtYmMwYi00MjcyLWE3NDUtODlmZjU3OTUyOGI4Iiwiam9iVGl0bGUiOiJTZW5pb3IgSmF2YSBCYWNrZW5kIERldmVsb3BlciIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:16:42.076Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:16:46.920Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:16:46.921Z [1] uploadResumeIfNeeded → 4845ms
+2025-09-23T17:16:46.941Z [1] fillBasics → done
+2025-09-23T17:16:46.941Z [1] fillBasics → 20ms
+2025-09-23T17:16:50.499Z [1] clickNextSteps → advanced 3557ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/c915df18-bc0b-4272-a745-89ff579528b8","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[155/192] Opening: https://www.dice.com/job-detail/2670ec48-08e6-49bf-9bb1-d0e9d99893ba
+2025-09-23T17:16:55.981Z [1] goto → https://www.dice.com/job-detail/2670ec48-08e6-49bf-9bb1-d0e9d99893ba
+2025-09-23T17:17:00.146Z [1] loaded job in 4164ms
+2025-09-23T17:17:03.184Z [1] clickApplyNow → clicking button:has-text("Easy Apply")
+2025-09-23T17:17:04.696Z [1] apply page ready in 541ms URL=https://www.dice.com/apply?eyJjb3JyZWxhdGlvbl9pZCI6IjgyODE2ZDBkLWJmYTUtNDc5Ni1hZTE2LTI4YTQzMDk3YTIyMSIsImRqdlZlcnNpb24iOiJuZXciLCJqb2JJZCI6IjI2NzBlYzQ4LTA4ZTYtNDliZi05YmIxLWQwZTlkOTk4OTNiYSIsImpvYlVybCI6Imh0dHBzOi8vd3d3LmRpY2UuY29tL2pvYi1kZXRhaWwvMjY3MGVjNDgtMDhlNi00OWJmLTliYjEtZDBlOWQ5OTg5M2JhIiwiam9iVGl0bGUiOiJUZWNoIExlYWQgLSBCYWNrZW5kIEFQSSBJbnRlZ3JhdGlvbiIsInNlYXJjaExpbmsiOiIifQ=%3D
+2025-09-23T17:17:04.697Z [1] captcha checks disabled (SKIP_CAPTCHA=1) — proceeding anyway
+2025-09-23T17:17:09.559Z [1] uploadResumeIfNeeded → already attached
+2025-09-23T17:17:09.559Z [1] uploadResumeIfNeeded → 4862ms
+2025-09-23T17:17:09.585Z [1] fillBasics → done
+2025-09-23T17:17:09.585Z [1] fillBasics → 26ms
+2025-09-23T17:17:13.033Z [1] clickNextSteps → advanced 3446ms
+{"ok":true,"jobUrl":"https://www.dice.com/job-detail/2670ec48-08e6-49bf-9bb1-d0e9d99893ba","applied":true,"mode":"LIVE","note":null,"finalUrl":"https://www.dice.com/apply/submit"}
+[156/192] Opening: https://www.dice.com/job-detail/af4b73d6-5eb5-4b03-b050-7df878584972
+2025-09-23T17:17:18.447Z [1] goto → https://www.dice.com/job-detail/af4b73d6-5eb5-4b03-b050-7df878584972
+2025-09-23T17:17:22.793Z [1] loaded job in 4344ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/af4b73d6-5eb5-4b03-b050-7df878584972","error":"Apply button not found/visible on this posting."}
+[156] apply-dice exited with 2
+[157/192] Opening: https://www.dice.com/job-detail/71c3ce3c-8c4e-46ea-af6a-7c75369d9817
+2025-09-23T17:17:35.088Z [1] goto → https://www.dice.com/job-detail/71c3ce3c-8c4e-46ea-af6a-7c75369d9817
+2025-09-23T17:17:39.289Z [1] loaded job in 4197ms
+{"ok":false,"jobUrl":"https://www.dice.com/job-detail/71c3ce3c-8c4e-46ea-af6a-7c75369d9817","error":"Apply button not found/visible on this posting."}
+[157] apply-dice exited with 2
+[158/192] Opening: https://www.dice.com/job-detail/816b840b-47df-4e70-8582-1beeac361508
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[158] apply-dice exited with 2
+[159/192] Opening: https://www.dice.com/job-detail/6549bf27-08e0-446b-922b-108ffa3f1783
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[159] apply-dice exited with 2
+[160/192] Opening: https://www.dice.com/job-detail/d9459150-3fc4-4b3b-8783-74aef1022f47
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[160] apply-dice exited with 2
+[161/192] Opening: https://www.dice.com/job-detail/95077bde-0e2b-4f1f-bb6d-0662f35abd4c
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[161] apply-dice exited with 2
+[162/192] Opening: https://www.dice.com/job-detail/e99cad1d-16bb-4285-ab8f-b93bbe82543b
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[162] apply-dice exited with 2
+[163/192] Opening: https://www.dice.com/job-detail/71bf4cc8-c93d-44c6-a94a-2be5f162c730
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[163] apply-dice exited with 2
+[164/192] Opening: https://www.dice.com/job-detail/e4756733-b2b8-40e5-805f-fd8ee39d1fb3
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[164] apply-dice exited with 2
+[165/192] Opening: https://www.dice.com/job-detail/7dac77c9-f691-41aa-b0a1-e15f531773d7
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[165] apply-dice exited with 2
+[166/192] Opening: https://www.dice.com/job-detail/9f7f3761-0b68-4a08-8b72-13b1a0b58c92
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[166] apply-dice exited with 2
+[167/192] Opening: https://www.dice.com/job-detail/92ed7298-0119-4f44-8baa-13f137120580
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[167] apply-dice exited with 2
+[168/192] Opening: https://www.dice.com/job-detail/90f285c6-d75a-4fe1-802e-07bea6c97e3a
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[168] apply-dice exited with 2
+[169/192] Opening: https://www.dice.com/job-detail/dd776be6-babe-4af7-aa02-70e4067cf1aa
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[169] apply-dice exited with 2
+[170/192] Opening: https://www.dice.com/job-detail/c29ee73c-1fe8-45fa-98c4-adc5cd54bfe1
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[170] apply-dice exited with 2
+[171/192] Opening: https://www.dice.com/job-detail/21fb7ec6-15e5-4551-b26b-fd41a7901850
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[171] apply-dice exited with 2
+[172/192] Opening: https://www.dice.com/job-detail/0a49c91f-72a0-40da-9055-dc95afd14c77
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[172] apply-dice exited with 2
+[173/192] Opening: https://www.dice.com/job-detail/c8bf1230-a2c6-44f3-b698-0db7dfc112ab
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[173] apply-dice exited with 2
+[174/192] Opening: https://www.dice.com/job-detail/1be4c367-4d1d-47ae-806a-ec20573a81ac
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[174] apply-dice exited with 2
+[175/192] Opening: https://www.dice.com/job-detail/75f4dcb0-7eee-4e40-9b60-d79a3e000849
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[175] apply-dice exited with 2
+[176/192] Opening: https://www.dice.com/job-detail/274b0f36-5939-4492-a11f-bee5d41f8be7
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[176] apply-dice exited with 2
+[177/192] Opening: https://www.dice.com/job-detail/d11a7cb3-d874-4842-a4a4-66c760be0a82
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[177] apply-dice exited with 2
+[178/192] Opening: https://www.dice.com/job-detail/032f4177-abf2-4605-ba45-1a4b9b0ae614
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[178] apply-dice exited with 2
+[179/192] Opening: https://www.dice.com/job-detail/9ce62d96-68e6-4e8d-81a9-f7174796d8a9
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[179] apply-dice exited with 2
+[180/192] Opening: https://www.dice.com/job-detail/255493c5-cf7c-4959-877f-b2be2f20b8f1
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[180] apply-dice exited with 2
+[181/192] Opening: https://www.dice.com/job-detail/72dc1df0-ed64-4e23-96f3-d22c007330d8
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[181] apply-dice exited with 2
+[182/192] Opening: https://www.dice.com/job-detail/0e651f60-84ec-4107-bb08-474d97e68e53
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[182] apply-dice exited with 2
+[183/192] Opening: https://www.dice.com/job-detail/01bebd98-3017-4c01-8d32-20c9914eb0e7
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[183] apply-dice exited with 2
+[184/192] Opening: https://www.dice.com/job-detail/45ef0147-09b3-45dd-8e49-1097d71919ce
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[184] apply-dice exited with 2
+[185/192] Opening: https://www.dice.com/job-detail/974d38c9-cdba-447a-b7d1-e93321001748
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[185] apply-dice exited with 2
+[186/192] Opening: https://www.dice.com/job-detail/8ea232c5-f171-4fd1-b07f-a4508adc3397
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[186] apply-dice exited with 2
+[187/192] Opening: https://www.dice.com/job-detail/737a3cf9-dbaa-48c8-bc10-b4198bc87b9e
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[187] apply-dice exited with 2
+[188/192] Opening: https://www.dice.com/job-detail/96ed9dff-8830-4d94-9b2f-bbbd5a58759a
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[188] apply-dice exited with 2
+[189/192] Opening: https://www.dice.com/job-detail/2d8e9ec1-0853-4b22-8d15-2caf1528af61
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[189] apply-dice exited with 2
+[190/192] Opening: https://www.dice.com/job-detail/3d55670b-2ce1-4a5c-ab7e-894a16b3fa6a
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[190] apply-dice exited with 2
+[191/192] Opening: https://www.dice.com/job-detail/1aaaa9e2-c7d3-47b9-8287-fb1589cd01f9
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[191] apply-dice exited with 2
+[192/192] Opening: https://www.dice.com/job-detail/569f21de-c6d3-4596-a906-c96e97f4e7b2
+ERROR: storage state not found at /home/sai/n8n-local/dice-profile-B/dice.storage.json
+Run: node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+[192] apply-dice exited with 2
+[2025-09-23T12:18:12-05:00] all done
+[2025-09-23T13:03:47-0500] kickoff daily run
+[2025-09-23T13:03:47-0500] docker compose up n8n/ollama
+time="2025-09-23T13:03:48-05:00" level=warning msg="/home/sai/slack/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container ollama  Running
+ Container n8n  Running
+[2025-09-23T13:03:48-05:00] scraping (parallel)
+[scrape] 2 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+[scrape] 1 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+[scrape] 3 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+[scrape] 4 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+2025-09-23T18:03:49.923Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+2025-09-23T18:03:49.959Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+2025-09-23T18:03:49.964Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+2025-09-23T18:03:49.980Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+2025-09-23T18:04:01.606Z page 1: no cards found → stopping.
+2025-09-23T18:04:01.609Z page 1: no cards found → stopping.
+[scrape] 5 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+[scrape] 6 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+2025-09-23T18:04:02.457Z page 1: no cards found → stopping.
+[scrape] 7 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+2025-09-23T18:04:03.071Z page 1: no cards found → stopping.
+[scrape] 8 → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=(react+OR+%22react+developer%22+OR+%22full+stack%22+OR+%22spring+boot%22)+AND+(java+OR+javascript)
+2025-09-23T18:04:03.667Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+2025-09-23T18:04:03.785Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+2025-09-23T18:04:03.987Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+2025-09-23T18:04:04.357Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=%28react+OR+%22react+developer%22+OR+%22full+stack%22+OR+%22spring+boot%22%29+AND+%28java+OR+javascript%29
+2025-09-23T18:04:14.186Z page 1: no cards found → stopping.
+2025-09-23T18:04:14.867Z page 1: no cards found → stopping.
+2025-09-23T18:04:15.270Z page 1: no cards found → stopping.
+2025-09-23T18:04:15.644Z page 1: no cards found → stopping.
+[dedupe-jsonl] wrote outputs/jobs_latest.jsonl (0 unique)
+Wrote outputs/jobs_latest.xlsx and jobs_latest.csv
+[multiday] no rows in input; nothing to append.
+[scrape-many] done. rows = 0
+[2025-09-23T13:04:16-05:00] batch apply (SKIP_SUBMIT=0)
+[apply-from-excel-llm] total jobs found in excel: 0
+[apply-from-excel-llm] using resume → /home/sai/n8n-local/dice-bot/resumes/Sai_Krishna_Uppuluri_Resume_Java.pdf
+[2025-09-23T13:04:16-05:00] all done

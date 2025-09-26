@@ -1,0 +1,23 @@
+{
+  "name": "dice-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "login": "node scripts/login-once.js",
+    "scrape": "node scripts/scrape-dice.js",
+    "scrape-many": "bash scripts/scrape-many.sh",
+    "apply": "node scripts/apply-dice.js",
+    "apply-from-excel-llm": "node scripts/apply-from-excel-llm.js",
+    "jsonl2csv": "node scripts/jsonl-to-csv.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "minimist": "^1.2.8",
+    "playwright": "^1.55.0",
+    "xlsx": "^0.18.5"
+  }
+}

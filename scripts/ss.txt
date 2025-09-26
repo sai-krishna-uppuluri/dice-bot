@@ -1,0 +1,13 @@
+
+
+  HEADLESS=0 APPLY=1 SKIP_SUBMIT=0 \
+node scripts/apply-dice.js \
+  "https://www.dice.com/job-detail/5c640ca5-6015-456e-92a2-36b76db43e5b" \
+  "/home/sai/n8n-local/dice-profile-B" \
+  "/home/sai/n8n-local/dice-bot/resumes/Sai_Krishna_Uppuluri_Resume_Java.pdf"
+
+node scripts/login-once.js "/home/sai/n8n-local/dice-profile-B" --headful
+HEADLESS=1 FILTER_W2=1 MAX_PAGES=10 bash scripts/scrape-many.sh "/home/sai/n8n-local/dice-profile-B"
+node scripts/jsonl-to-excel.js outputs/ outputs/jobs_latest.xlsx
+APPLY=1 SKIP_SUBMIT=0 HEADLESS=1 \
+node scripts/apply-from-excel.js outputs/jobs_latest.xlsx "/home/sai/n8n-local/dice-profile-B"

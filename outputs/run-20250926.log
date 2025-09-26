@@ -1,0 +1,37 @@
+[2025-09-26T10:11:12-0500] kickoff daily run
+[2025-09-26T10:11:12-0500] docker compose up n8n/ollama
+time="2025-09-26T10:11:13-05:00" level=warning msg="/home/sai/slack/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unable to get image 'ollama/ollama:latest': Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+[2025-09-26T10:11:13-05:00] scraping (parallel)
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+2025-09-26T15:11:18.667Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=React
+2025-09-26T15:11:21.356Z page 1: no cards found → stopping.
+2025-09-26T15:11:21.357Z done. rows = 0
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+2025-09-26T15:11:21.971Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=full+stack+developer
+2025-09-26T15:11:24.470Z page 1: no cards found → stopping.
+2025-09-26T15:11:24.470Z done. rows = 0
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+2025-09-26T15:11:25.452Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=java+full+stack+developer
+2025-09-26T15:11:28.382Z page 1: no cards found → stopping.
+2025-09-26T15:11:28.382Z done. rows = 0
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+2025-09-26T15:11:28.858Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=Node.js+developer
+2025-09-26T15:11:31.543Z page 1: no cards found → stopping.
+2025-09-26T15:11:31.543Z done. rows = 0
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+2025-09-26T15:11:32.423Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=TypeScript+Developer
+2025-09-26T15:11:34.920Z page 1: no cards found → stopping.
+2025-09-26T15:11:34.920Z done. rows = 0
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+2025-09-26T15:11:35.427Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=frontend+developer
+2025-09-26T15:11:38.634Z page 1: no cards found → stopping.
+2025-09-26T15:11:38.634Z done. rows = 0
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+2025-09-26T15:11:39.132Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=backend+developer
+2025-09-26T15:11:41.617Z page 1: no cards found → stopping.
+2025-09-26T15:11:41.618Z done. rows = 0
+[scrape] → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=(react+OR+%22react+developer%22+OR+%22full+stack%22+OR+%22spring+boot%22)+AND+(java+OR+javascript)
+2025-09-26T15:11:42.208Z goto → https://www.dice.com/jobs?filters.postedDate=ONE&filters.easyApply=true&filters.employmentType=PARTTIME%7CCONTRACTS%7CTHIRD_PARTY&q=(react+OR+%22react+developer%22+OR+%22full+stack%22+OR+%22spring+boot%22)+AND+(java+OR+javascript)
+2025-09-26T15:11:44.879Z page 1: no cards found → stopping.
+2025-09-26T15:11:44.879Z done. rows = 0
